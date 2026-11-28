@@ -1,80 +1,20 @@
 {
-  "generatedAt": "2026-11-28T04:15:40.098Z",
+  "generatedAt": "2026-11-28T21:43:36.400Z",
   "source": "nba-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 10,
+  "recordCount": 9,
   "errors": [],
   "data": {
-    "generatedAt": "2026-11-28T04:15:40.098Z",
+    "generatedAt": "2026-11-28T21:43:36.400Z",
     "constants": {
       "netRtgToPoints": 0.45,
       "homeCourtBonus": 1.5,
       "logisticSlope": 0.105
     },
     "teamCount": 30,
-    "gameCount": 10,
+    "gameCount": 9,
     "results": [
-      {
-        "eventId": "fd_36358263",
-        "homeTeam": "Phoenix Suns",
-        "awayTeam": "Dallas Mavericks",
-        "homeWinProb": 0.6197,
-        "awayWinProb": 0.3803,
-        "expectedMargin": 4.65,
-        "homeNetRtg": -0.1111111111111111,
-        "awayNetRtg": -7.111111111111111,
-        "calibrated": false,
-        "startTime": "2026-11-28T02:11:00.000Z"
-      },
-      {
-        "eventId": "fd_36358267",
-        "homeTeam": "Utah Jazz",
-        "awayTeam": "Denver Nuggets",
-        "homeWinProb": 0.401,
-        "awayWinProb": 0.599,
-        "expectedMargin": -3.82,
-        "homeNetRtg": -8.2,
-        "awayNetRtg": 3.625,
-        "calibrated": false,
-        "startTime": "2026-11-28T02:41:00.000Z"
-      },
-      {
-        "eventId": "fd_36358268",
-        "homeTeam": "Los Angeles Clippers",
-        "awayTeam": "New Orleans Pelicans",
-        "homeWinProb": 0.701,
-        "awayWinProb": 0.299,
-        "expectedMargin": 8.11,
-        "homeNetRtg": 0.125,
-        "awayNetRtg": -14.571428571428571,
-        "calibrated": false,
-        "startTime": "2026-11-28T02:41:00.000Z"
-      },
-      {
-        "eventId": "fd_36358266",
-        "homeTeam": "Portland Trail Blazers",
-        "awayTeam": "Golden State Warriors",
-        "homeWinProb": 0.7423,
-        "awayWinProb": 0.2577,
-        "expectedMargin": 10.08,
-        "homeNetRtg": 5.5,
-        "awayNetRtg": -13.555555555555555,
-        "calibrated": false,
-        "startTime": "2026-11-28T02:42:00.000Z"
-      },
-      {
-        "eventId": "fd_36358261",
-        "homeTeam": "San Antonio Spurs",
-        "awayTeam": "Los Angeles Lakers",
-        "homeWinProb": 0.5815,
-        "awayWinProb": 0.4185,
-        "expectedMargin": 3.13,
-        "homeNetRtg": 10.5,
-        "awayNetRtg": 6.875,
-        "calibrated": false,
-        "startTime": "2026-11-28T02:44:00.000Z"
-      },
       {
         "eventId": "fd_36361509",
         "homeTeam": "Washington Wizards",
@@ -134,6 +74,54 @@
         "awayNetRtg": 5,
         "calibrated": false,
         "startTime": "2026-11-29T01:40:00.000Z"
+      },
+      {
+        "eventId": "fd_36372157",
+        "homeTeam": "Atlanta Hawks",
+        "awayTeam": "Philadelphia 76ers",
+        "homeWinProb": 0.4921,
+        "awayWinProb": 0.5079,
+        "expectedMargin": -0.3,
+        "homeNetRtg": 1,
+        "awayNetRtg": 5,
+        "calibrated": false,
+        "startTime": "2026-12-05T00:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36372524",
+        "homeTeam": "Dallas Mavericks",
+        "awayTeam": "San Antonio Spurs",
+        "homeWinProb": 0.5039,
+        "awayWinProb": 0.4961,
+        "expectedMargin": 0.15,
+        "homeNetRtg": 9.11111111111111,
+        "awayNetRtg": 12.11111111111111,
+        "calibrated": false,
+        "startTime": "2026-12-05T02:40:00.000Z"
+      },
+      {
+        "eventId": "fd_36372155",
+        "homeTeam": "Detroit Pistons",
+        "awayTeam": "Boston Celtics",
+        "homeWinProb": 0.4986,
+        "awayWinProb": 0.5014,
+        "expectedMargin": -0.05,
+        "homeNetRtg": 4,
+        "awayNetRtg": 7.454545454545454,
+        "calibrated": false,
+        "startTime": "2026-12-06T00:40:00.000Z"
+      },
+      {
+        "eventId": "fd_36372512",
+        "homeTeam": "Portland Trail Blazers",
+        "awayTeam": "Memphis Grizzlies",
+        "homeWinProb": 0.5162,
+        "awayWinProb": 0.4838,
+        "expectedMargin": 0.62,
+        "homeNetRtg": 7.857142857142857,
+        "awayNetRtg": 9.818181818181818,
+        "calibrated": false,
+        "startTime": "2026-12-06T03:10:00.000Z"
       }
     ]
   }
