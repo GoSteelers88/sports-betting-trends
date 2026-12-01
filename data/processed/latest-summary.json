@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T04:40:40.807Z",
+  "generatedAt": "2026-12-01T11:12:16.621Z",
   "ready": true,
-  "recordsIngested": 3755,
-  "recordsCompleted": 3755,
+  "recordsIngested": 3756,
+  "recordsCompleted": 3756,
   "recordsRejected": 0,
   "leagues": [
     {
@@ -67,14 +67,14 @@
     },
     {
       "league": "NBA",
-      "games": 347,
+      "games": 348,
       "conferences": [
         "Eastern",
         "Western"
       ],
-      "avgPoints": 112.71469740634005,
-      "avgRebounds": 43.069164265129686,
-      "avgAssists": 26.501440922190202,
+      "avgPoints": 112.69252873563218,
+      "avgRebounds": 43.05747126436781,
+      "avgAssists": 26.479885057471265,
       "avgYards": null,
       "recentAvgPoints": 108,
       "recentAvgYards": null,
@@ -83,7 +83,7 @@
       "confidence": 1,
       "ncaab": null,
       "advanced": {
-        "games": 347,
+        "games": 348,
         "pace": null,
         "oRtg": null,
         "dRtg": null,
@@ -227,8 +227,8 @@
           "ftRate": null,
           "sos": null
         },
-        "Clippers": {
-          "games": 13,
+        "Kings": {
+          "games": 14,
           "pace": null,
           "oRtg": null,
           "dRtg": null,
@@ -239,7 +239,7 @@
           "ftRate": null,
           "sos": null
         },
-        "Kings": {
+        "Clippers": {
           "games": 13,
           "pace": null,
           "oRtg": null,
@@ -435,8 +435,8 @@
         "Southeastern Conference"
       ],
       "avgPoints": 75.42361533779672,
-      "avgRebounds": 36.10535931790499,
-      "avgAssists": 14.320036540803898,
+      "avgRebounds": 36.10596833130329,
+      "avgAssists": 14.321254567600487,
       "avgYards": null,
       "recentAvgPoints": 66.9,
       "recentAvgYards": null,
@@ -8652,38 +8652,160 @@
     {
       "league": "NBA",
       "conference": null,
-      "gameDate": "2026-12-01T03:11:00.000Z",
-      "matchup": "New Orleans Pelicans at Sacramento Kings",
-      "pickTeam": "New Orleans Pelicans",
-      "opponent": "Sacramento Kings",
-      "spread": -10.5,
-      "modelSpread": 1.3,
-      "line": "New Orleans Pelicans -10.5",
-      "score": 57,
-      "confidence": 52,
+      "gameDate": "2026-12-02T00:40:00.000Z",
+      "matchup": "Atlanta Hawks at Miami Heat",
+      "pickTeam": "Miami Heat",
+      "opponent": "Atlanta Hawks",
+      "spread": -2.5,
+      "modelSpread": -2.4,
+      "line": "Miami Heat -2.5",
+      "score": 70,
+      "confidence": 67,
       "rationaleSignals": [
-        "Momentum edge +0.80 (last-10 trend proxy)",
-        "ATS edge unavailable (limited ATS sample)",
-        "History sample New Orleans Pelicans: 0 games (mapped New Orleans Pelicans) vs Sacramento Kings: 13 games",
-        "Away (+-2.5 pt adjustment)",
-        "Rest: New Orleans Pelicans ? vs Sacramento Kings B2B",
-        "Market line -10.5, model estimate +1.3 (regression to mean)"
+        "Momentum edge +0.20 (last-10 trend proxy)",
+        "ATS edge +0.100",
+        "History sample Miami Heat: 13 games (mapped Heat) vs Atlanta Hawks: 12 games",
+        "Home court (+2.5 pt adjustment)",
+        "Rest: Miami Heat 3d rest vs Atlanta Hawks 3d rest",
+        "2 books: avg -2.5, variance 0 (tight consensus)"
       ],
-      "momentumEdge": 0.8,
+      "momentumEdge": 0.2,
+      "atsEdge": 0.1,
+      "mlbModelProb": null,
+      "mlbEdge": null,
+      "atsRecord": {
+        "wins": 46,
+        "losses": 35,
+        "coverPct": 56.8
+      }
+    },
+    {
+      "league": "NBA",
+      "conference": null,
+      "gameDate": "2026-12-02T01:40:00.000Z",
+      "matchup": "Toronto Raptors at Houston Rockets",
+      "pickTeam": "Houston Rockets",
+      "opponent": "Toronto Raptors",
+      "spread": -6.5,
+      "modelSpread": -8.1,
+      "line": "Houston Rockets -6.5",
+      "score": 64,
+      "confidence": 59,
+      "rationaleSignals": [
+        "Momentum edge +1.00 (last-10 trend proxy)",
+        "ATS edge +0.100",
+        "History sample Houston Rockets: 14 games (mapped Rockets) vs Toronto Raptors: 13 games",
+        "Home court (+2.5 pt adjustment)",
+        "Rest: Houston Rockets B2B vs Toronto Raptors 3d rest",
+        "2 books: avg -6.5, variance 0 (tight consensus)"
+      ],
+      "momentumEdge": 1,
+      "atsEdge": 0.1,
+      "mlbModelProb": null,
+      "mlbEdge": null,
+      "atsRecord": {
+        "wins": 36,
+        "losses": 46,
+        "coverPct": 43.9
+      }
+    },
+    {
+      "league": "NBA",
+      "conference": null,
+      "gameDate": "2026-12-02T01:10:00.000Z",
+      "matchup": "New York Knicks at Chicago Bulls",
+      "pickTeam": "Chicago Bulls",
+      "opponent": "New York Knicks",
+      "spread": 7.8,
+      "modelSpread": 0.2,
+      "line": "Chicago Bulls +7.8",
+      "score": 63,
+      "confidence": 59,
+      "rationaleSignals": [
+        "Momentum edge +0.20 (last-10 trend proxy)",
+        "ATS edge unavailable (limited ATS sample)",
+        "History sample Chicago Bulls: 13 games (mapped Bulls) vs New York Knicks: 0 games",
+        "Home court (+2.5 pt adjustment)",
+        "Rest: Chicago Bulls 3d rest vs New York Knicks ?",
+        "2 books: avg 7.8, variance 0.06 (tight consensus)",
+        "Market line +7.8, model estimate +0.2 (regression to mean)"
+      ],
+      "momentumEdge": 0.2,
       "atsEdge": null,
       "mlbModelProb": null,
       "mlbEdge": null,
       "atsRecord": {
-        "wins": 44,
-        "losses": 37,
-        "coverPct": 54.3
+        "wins": 38,
+        "losses": 43,
+        "coverPct": 46.9
+      }
+    },
+    {
+      "league": "NBA",
+      "conference": null,
+      "gameDate": "2026-12-02T00:10:00.000Z",
+      "matchup": "Memphis Grizzlies at Philadelphia 76ers",
+      "pickTeam": "Memphis Grizzlies",
+      "opponent": "Philadelphia 76ers",
+      "spread": 5.3,
+      "modelSpread": -2.1,
+      "line": "Memphis Grizzlies +5.3",
+      "score": 61,
+      "confidence": 57,
+      "rationaleSignals": [
+        "Momentum edge +0.20 (last-10 trend proxy)",
+        "ATS edge +0.300",
+        "History sample Memphis Grizzlies: 15 games (mapped Grizzlies) vs Philadelphia 76ers: 14 games",
+        "Away (+-2.5 pt adjustment)",
+        "Rest: Memphis Grizzlies 3d rest vs Philadelphia 76ers 3d rest",
+        "2 books: avg 5.3, variance 0.06 (tight consensus)",
+        "Market line +5.3, model estimate -2.1 (regression to mean)"
+      ],
+      "momentumEdge": 0.2,
+      "atsEdge": 0.3,
+      "mlbModelProb": null,
+      "mlbEdge": null,
+      "atsRecord": {
+        "wins": 37,
+        "losses": 45,
+        "coverPct": 45.1
+      }
+    },
+    {
+      "league": "NBA",
+      "conference": null,
+      "gameDate": "2026-12-02T02:10:00.000Z",
+      "matchup": "Los Angeles Clippers at Phoenix Suns",
+      "pickTeam": "Phoenix Suns",
+      "opponent": "Los Angeles Clippers",
+      "spread": -6.5,
+      "modelSpread": -7.1,
+      "line": "Phoenix Suns -6.5",
+      "score": 61,
+      "confidence": 58,
+      "rationaleSignals": [
+        "Momentum edge +0.80 (last-10 trend proxy)",
+        "ATS edge +0.000",
+        "History sample Phoenix Suns: 15 games (mapped Suns) vs Los Angeles Clippers: 13 games",
+        "Home court (+2.5 pt adjustment)",
+        "Rest: Phoenix Suns 3d rest vs Los Angeles Clippers 2d rest",
+        "2 books: avg -6.5, variance 0 (tight consensus)"
+      ],
+      "momentumEdge": 0.8,
+      "atsEdge": 0,
+      "mlbModelProb": null,
+      "mlbEdge": null,
+      "atsRecord": {
+        "wins": 47,
+        "losses": 35,
+        "coverPct": 57.3
       }
     }
   ],
   "topBestBetsTarget": 5,
-  "topBestBetsDateEt": "2026-11-30",
+  "topBestBetsDateEt": "2026-12-01",
   "topBestBetsFallbackUsed": false,
-  "bestBetsNote": "Only 1 eligible game found on 2026-11-30 (America/New_York). Top 5 is not backfilled from other dates.",
+  "bestBetsNote": null,
   "bestBetModel": {
     "momentumWeight": 16,
     "atsWeight": 18,
@@ -9009,7 +9131,7 @@
         "player": "Isaiah Crawford",
         "team": "Houston Rockets",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Knee",
         "returnDate": "2026-12-01"
       },
@@ -9198,18 +9320,10 @@
         "returnDate": "2026-12-21"
       },
       {
-        "player": "Herbert Jones",
-        "team": "New Orleans Pelicans",
-        "position": "F",
-        "status": "Out",
-        "injuryType": "Knee",
-        "returnDate": "2026-12-02"
-      },
-      {
         "player": "Yves Missi",
         "team": "New Orleans Pelicans",
         "position": "C",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Knee",
         "returnDate": "2026-12-02"
       },
@@ -9217,7 +9331,15 @@
         "player": "Trey Murphy III",
         "team": "New Orleans Pelicans",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
+        "injuryType": "Knee",
+        "returnDate": "2026-12-02"
+      },
+      {
+        "player": "Herbert Jones",
+        "team": "New Orleans Pelicans",
+        "position": "F",
+        "status": "Day-To-Day",
         "injuryType": "Knee",
         "returnDate": "2026-12-02"
       },
@@ -9816,14 +9938,6 @@
         "returnDate": "2027-02-15"
       },
       {
-        "player": "Jaycee Horn",
-        "team": "Carolina Panthers",
-        "position": "CB",
-        "status": "Injured Reserve",
-        "injuryType": "Quadriceps",
-        "returnDate": "2026-12-06"
-      },
-      {
         "player": "Colston Loveland",
         "team": "Chicago Bears",
         "position": "TE",
@@ -9904,14 +10018,6 @@
         "returnDate": "2026-12-20"
       },
       {
-        "player": "Deshaun Watson",
-        "team": "Cleveland Browns",
-        "position": "QB",
-        "status": "Out",
-        "injuryType": "Knee - ACL",
-        "returnDate": "2027-02-15"
-      },
-      {
         "player": "Derek Barnett",
         "team": "Cleveland Browns",
         "position": "DE",
@@ -9926,6 +10032,14 @@
         "status": "Out",
         "injuryType": "Quadriceps",
         "returnDate": "2026-12-06"
+      },
+      {
+        "player": "Deshaun Watson",
+        "team": "Cleveland Browns",
+        "position": "QB",
+        "status": "Out",
+        "injuryType": "Knee - ACL",
+        "returnDate": "2027-02-15"
       },
       {
         "player": "Malachi Corley",
@@ -10992,14 +11106,6 @@
         "returnDate": "2027-02-15"
       },
       {
-        "player": "Sam Okuayinonu",
-        "team": "San Francisco 49ers",
-        "position": "DT",
-        "status": "Injured Reserve",
-        "injuryType": "Foot",
-        "returnDate": "2026-12-17"
-      },
-      {
         "player": "Quenton Nelson",
         "team": "Seattle Seahawks",
         "position": "G",
@@ -11045,7 +11151,7 @@
         "position": "RB",
         "status": "Questionable",
         "injuryType": "Shoulder",
-        "returnDate": "2026-11-30"
+        "returnDate": "2026-12-06"
       },
       {
         "player": "SirVocea Dennis",
