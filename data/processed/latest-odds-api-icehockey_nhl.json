@@ -1,17 +1,61 @@
 {
-  "fetchedAt": "2026-12-02T12:28:38.164Z",
+  "fetchedAt": "2026-12-02T15:44:27.692Z",
   "league": "icehockey_nhl",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 9,
+  "eventCount": 10,
   "sampleEvent": {
-    "id": "fd_36387252",
+    "id": "bv_34464195",
     "sport_key": "icehockey_nhl",
-    "commence_time": "2026-12-03T00:40:00.000Z",
-    "home_team": "Montreal Canadiens",
-    "away_team": "Tampa Bay Lightning"
+    "commence_time": "2026-12-03T00:30:00.000Z",
+    "home_team": "Home Goals",
+    "away_team": "Away Goals"
   },
   "events": [
+    {
+      "id": "bv_34464195",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-03T00:30:00.000Z",
+      "home_team": "Home Goals",
+      "away_team": "Away Goals",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Away Goals",
+                  "price": 135
+                },
+                {
+                  "name": "Home Goals",
+                  "price": -160
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -125,
+                  "point": 18.5
+                },
+                {
+                  "name": "Under",
+                  "price": 105,
+                  "point": 18.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fd_36387252",
       "sport_key": "icehockey_nhl",
@@ -57,12 +101,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -128,
+                  "price": -120,
                   "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": 104,
+                  "price": -102,
                   "point": 5.5
                 }
               ]
@@ -106,13 +150,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
-                  "point": 6
+                  "price": -125,
+                  "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": -112,
-                  "point": 6
+                  "price": 105,
+                  "point": 5.5
                 }
               ]
             }
@@ -165,12 +209,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -104,
+                  "price": -106,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -118,
+                  "price": -114,
                   "point": 6.5
                 }
               ]
@@ -186,12 +230,12 @@
               "outcomes": [
                 {
                   "name": "Pittsburgh Penguins",
-                  "price": -230,
+                  "price": -225,
                   "point": 1.5
                 },
                 {
                   "name": "St. Louis Blues",
-                  "price": 190,
+                  "price": 185,
                   "point": -1.5
                 }
               ]
@@ -201,11 +245,11 @@
               "outcomes": [
                 {
                   "name": "Pittsburgh Penguins",
-                  "price": 110
+                  "price": 115
                 },
                 {
                   "name": "St. Louis Blues",
-                  "price": -130
+                  "price": -135
                 }
               ]
             },
