@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-03T16:31:36.755Z",
+  "generatedAt": "2026-12-03T21:51:06.385Z",
   "source": "nhl-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 11,
+  "recordCount": 15,
   "errors": [
     "unmodeled: Michigan State Spartans @ Ohio State Buckeyes (fd_36380529)",
     "unmodeled: Dallas Stars @ Seattle Kraken (fd_36391358)",
@@ -36,14 +36,14 @@
     "unmodeled: Detroit Clutch @ Vegas Vanguards (fd_36337032)"
   ],
   "data": {
-    "generatedAt": "2026-12-03T16:31:36.755Z",
+    "generatedAt": "2026-12-03T21:51:06.385Z",
     "constants": {
       "goalDiffToMargin": 0.5,
       "homeIceBonus": 0.2,
       "logisticSlope": 0.3
     },
     "teamCount": 31,
-    "gameCount": 40,
+    "gameCount": 44,
     "results": [
       {
         "eventId": "fd_36391339",
@@ -176,6 +176,54 @@
         "awayNetRtg": 1.2105263157894737,
         "calibrated": false,
         "startTime": "2026-12-04T03:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36395280",
+        "homeTeam": "New York Islanders",
+        "awayTeam": "San Jose Sharks",
+        "homeWinProb": 0.5466,
+        "awayWinProb": 0.4534,
+        "expectedMargin": 0.62,
+        "homeNetRtg": -0.5384615384615384,
+        "awayNetRtg": -1.3846153846153846,
+        "calibrated": false,
+        "startTime": "2026-12-05T00:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36395282",
+        "homeTeam": "St. Louis Blues",
+        "awayTeam": "Chicago Blackhawks",
+        "homeWinProb": 0.5676,
+        "awayWinProb": 0.4324,
+        "expectedMargin": 0.91,
+        "homeNetRtg": 0.21428571428571427,
+        "awayNetRtg": -1.2,
+        "calibrated": false,
+        "startTime": "2026-12-05T01:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36395284",
+        "homeTeam": "Vancouver Canucks",
+        "awayTeam": "Buffalo Sabres",
+        "homeWinProb": 0.4261,
+        "awayWinProb": 0.5739,
+        "expectedMargin": -0.99,
+        "homeNetRtg": -2,
+        "awayNetRtg": 0.38461538461538464,
+        "calibrated": false,
+        "startTime": "2026-12-05T02:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36395279",
+        "homeTeam": "Anaheim Ducks",
+        "awayTeam": "Seattle Kraken",
+        "homeWinProb": 0.5467,
+        "awayWinProb": 0.4533,
+        "expectedMargin": 0.62,
+        "homeNetRtg": 0.07142857142857142,
+        "awayNetRtg": -0.7777777777777778,
+        "calibrated": false,
+        "startTime": "2026-12-05T03:10:00.000Z"
       }
     ]
   }

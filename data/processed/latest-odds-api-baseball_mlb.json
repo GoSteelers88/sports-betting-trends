@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-11-29T03:18:56.013Z",
+  "fetchedAt": "2026-12-03T21:54:15.624Z",
   "league": "baseball_mlb",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 1,
+  "eventCount": 2,
   "sampleEvent": {
-    "id": "fd_36375836",
+    "id": "fd_36396806",
     "sport_key": "baseball_mlb",
-    "commence_time": "2026-11-29T02:00:00.000Z",
+    "commence_time": "2026-12-04T08:00:00.000Z",
     "home_team": "Sydney Blue Sox",
-    "away_team": "Adelaide Giants"
+    "away_team": "Perth Heat"
   },
   "events": [
     {
-      "id": "fd_36375836",
+      "id": "fd_36396806",
       "sport_key": "baseball_mlb",
       "sport_title": "MLB",
-      "commence_time": "2026-11-29T02:00:00.000Z",
+      "commence_time": "2026-12-04T08:00:00.000Z",
       "home_team": "Sydney Blue Sox",
-      "away_team": "Adelaide Giants",
+      "away_team": "Perth Heat",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -28,12 +28,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Adelaide Giants",
-                  "price": -4500
+                  "name": "Perth Heat",
+                  "price": -205
                 },
                 {
                   "name": "Sydney Blue Sox",
-                  "price": 1100
+                  "price": 158
                 }
               ]
             },
@@ -41,14 +41,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Adelaide Giants",
-                  "price": -114,
-                  "point": -5.5
+                  "name": "Perth Heat",
+                  "price": -122,
+                  "point": -1.5
                 },
                 {
                   "name": "Sydney Blue Sox",
-                  "price": -114,
-                  "point": 5.5
+                  "price": -106,
+                  "point": 1.5
                 }
               ]
             },
@@ -57,13 +57,72 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -130,
-                  "point": 11.5
+                  "price": -110,
+                  "point": 8.5
                 },
                 {
                   "name": "Under",
-                  "price": 102,
-                  "point": 11.5
+                  "price": -110,
+                  "point": 8.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36396800",
+      "sport_key": "baseball_mlb",
+      "sport_title": "MLB",
+      "commence_time": "2026-12-04T08:30:00.000Z",
+      "home_team": "Adelaide Giants",
+      "away_team": "Brisbane Bandits",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bandits",
+                  "price": 122
+                },
+                {
+                  "name": "Adelaide Giants",
+                  "price": -156
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bandits",
+                  "price": -188,
+                  "point": 1.5
+                },
+                {
+                  "name": "Adelaide Giants",
+                  "price": 142,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 7.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 7.5
                 }
               ]
             }
