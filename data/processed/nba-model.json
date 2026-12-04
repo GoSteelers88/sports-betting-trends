@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-04T11:16:46.473Z",
+  "generatedAt": "2026-12-04T22:00:44.612Z",
   "source": "nba-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 4,
+  "recordCount": 5,
   "errors": [],
   "data": {
-    "generatedAt": "2026-12-04T11:16:46.473Z",
+    "generatedAt": "2026-12-04T22:00:44.612Z",
     "constants": {
       "netRtgToPoints": 0.45,
       "homeCourtBonus": 1.5,
       "logisticSlope": 0.105
     },
     "teamCount": 30,
-    "gameCount": 4,
+    "gameCount": 5,
     "results": [
       {
         "eventId": "fd_36372157",
@@ -62,6 +62,18 @@
         "awayNetRtg": 7.583333333333333,
         "calibrated": false,
         "startTime": "2026-12-06T03:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36394028",
+        "homeTeam": "Houston Rockets",
+        "awayTeam": "Phoenix Suns",
+        "homeWinProb": 0.6453,
+        "awayWinProb": 0.3547,
+        "expectedMargin": 5.7,
+        "homeNetRtg": 11.083333333333334,
+        "awayNetRtg": 1.75,
+        "calibrated": false,
+        "startTime": "2026-12-06T20:40:00.000Z"
       }
     ]
   }
