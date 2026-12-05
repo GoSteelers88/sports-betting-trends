@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:01:34.236Z",
+  "generatedAt": "2026-12-05T10:01:23.960Z",
   "source": "nfl-quant-dryrun",
   "record": {
     "wins": 189,
@@ -95,11 +95,11 @@
   ],
   "props": {
     "record": {
-      "wins": 673,
-      "losses": 400,
+      "wins": 672,
+      "losses": 402,
       "pushes": 7
     },
-    "settled": 1080,
+    "settled": 1081,
     "noData": 104,
     "examples": [
       {
@@ -109,7 +109,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "73.2 recYds/gm season avg, clear top target (8.4 targets/gm), dome game ideal for passing volume.",
+        "rationale": "Elite target share (8.4/g, 73.2 avg recYds) in Mahomes' dome offense vs a PHI D that still allows big-play TEs.",
         "season": 2024,
         "week": 22
       },
@@ -120,7 +120,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "74.1 recYds/gm season avg, leads KC in targets (9.3/gm), favorable dome conditions for volume passing.",
+        "rationale": "Heavy target volume (9.3/g) and 74 recYds avg; KC passing attack leans on him in big games.",
         "season": 2024,
         "week": 22
       },
@@ -131,7 +131,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "75.1 recYds/gm season avg, 7.6 targets/gm as PHI's clear WR1 in explosive offense.",
+        "rationale": "75 recYds avg on 7.6 targets/g; PHI's explosive offense (28.4 PPG) vs KC's middling pass D.",
         "season": 2024,
         "week": 22
       },
@@ -142,7 +142,7 @@
         "threshold": 50,
         "side": "over",
         "result": "win",
-        "rationale": "63.9 recYds/gm season avg with steady 7.0 targets/gm as reliable WR2 in high-powered PHI attack.",
+        "rationale": "64 recYds avg, 7 targets/g in a top-5 scoring offense; dome conditions favor passing volume.",
         "season": 2024,
         "week": 22
       },
@@ -153,7 +153,7 @@
         "threshold": 250,
         "side": "under",
         "result": "win",
-        "rationale": "193.6 ypg season avg well below threshold; Hurts' run-heavy offense (41 rushYds/gm) limits passing volume.",
+        "rationale": "193.6 passYds season avg; PHI leans on run-heavy, run-pass option scheme suppressing pass volume.",
         "season": 2024,
         "week": 22
       },
@@ -175,7 +175,7 @@
         "threshold": 75,
         "side": "under",
         "result": "win",
-        "rationale": "Season avg only 49.3 rushYds, shared backfield role limits volume, well below 75 threshold.",
+        "rationale": "49.3 rushYds season avg; shared backfield touches with McKinnon/Perine cap upside vs tough PHI front.",
         "season": 2024,
         "week": 22
       },
@@ -184,9 +184,9 @@
         "team": "KC",
         "stat": "passYds",
         "threshold": 250,
-        "side": "over",
-        "result": "win",
-        "rationale": "Elite 287 ypg season avg, dome neutralizes weather, KC's #1 seed offense faces tough but beatable PHI secondary.",
+        "side": "under",
+        "result": "loss",
+        "rationale": "PHI allowed only 358 PA (17.9/g), a stingy defense that could limit Mahomes below his 287 season avg.",
         "season": 2024,
         "week": 22
       }
