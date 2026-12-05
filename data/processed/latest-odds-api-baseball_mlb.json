@@ -1,81 +1,22 @@
 {
-  "fetchedAt": "2026-12-03T21:54:15.624Z",
+  "fetchedAt": "2026-12-05T02:00:38.416Z",
   "league": "baseball_mlb",
   "regions": "us",
   "markets": "h2h,spreads,totals",
   "eventCount": 2,
   "sampleEvent": {
-    "id": "fd_36396806",
+    "id": "fd_36401207",
     "sport_key": "baseball_mlb",
-    "commence_time": "2026-12-04T08:00:00.000Z",
-    "home_team": "Sydney Blue Sox",
-    "away_team": "Perth Heat"
+    "commence_time": "2026-12-05T04:30:00.000Z",
+    "home_team": "Adelaide Giants",
+    "away_team": "Brisbane Bandits"
   },
   "events": [
     {
-      "id": "fd_36396806",
+      "id": "fd_36401207",
       "sport_key": "baseball_mlb",
       "sport_title": "MLB",
-      "commence_time": "2026-12-04T08:00:00.000Z",
-      "home_team": "Sydney Blue Sox",
-      "away_team": "Perth Heat",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Perth Heat",
-                  "price": -205
-                },
-                {
-                  "name": "Sydney Blue Sox",
-                  "price": 158
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Perth Heat",
-                  "price": -122,
-                  "point": -1.5
-                },
-                {
-                  "name": "Sydney Blue Sox",
-                  "price": -106,
-                  "point": 1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 8.5
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 8.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36396800",
-      "sport_key": "baseball_mlb",
-      "sport_title": "MLB",
-      "commence_time": "2026-12-04T08:30:00.000Z",
+      "commence_time": "2026-12-05T04:30:00.000Z",
       "home_team": "Adelaide Giants",
       "away_team": "Brisbane Bandits",
       "bookmakers": [
@@ -88,11 +29,11 @@
               "outcomes": [
                 {
                   "name": "Brisbane Bandits",
-                  "price": 122
+                  "price": 104
                 },
                 {
                   "name": "Adelaide Giants",
-                  "price": -156
+                  "price": -132
                 }
               ]
             },
@@ -101,12 +42,12 @@
               "outcomes": [
                 {
                   "name": "Brisbane Bandits",
-                  "price": -188,
+                  "price": -198,
                   "point": 1.5
                 },
                 {
                   "name": "Adelaide Giants",
-                  "price": 142,
+                  "price": 150,
                   "point": -1.5
                 }
               ]
@@ -116,13 +57,72 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
-                  "point": 7.5
+                  "price": -125,
+                  "point": 8.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 7.5
+                  "price": 105,
+                  "point": 8.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36401221",
+      "sport_key": "baseball_mlb",
+      "sport_title": "MLB",
+      "commence_time": "2026-12-05T07:00:00.000Z",
+      "home_team": "Sydney Blue Sox",
+      "away_team": "Perth Heat",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Perth Heat",
+                  "price": -113
+                },
+                {
+                  "name": "Sydney Blue Sox",
+                  "price": -113
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Perth Heat",
+                  "price": 148,
+                  "point": -1.5
+                },
+                {
+                  "name": "Sydney Blue Sox",
+                  "price": -196,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 105,
+                  "point": 8.5
+                },
+                {
+                  "name": "Under",
+                  "price": -125,
+                  "point": 8.5
                 }
               ]
             }
