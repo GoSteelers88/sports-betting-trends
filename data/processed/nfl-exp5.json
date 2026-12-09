@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:46:45.044Z",
+  "generatedAt": "2026-12-09T12:44:31.460Z",
   "source": "nfl-quant-dryrun",
   "record": {
     "wins": 189,
@@ -95,8 +95,8 @@
   ],
   "props": {
     "record": {
-      "wins": 673,
-      "losses": 401,
+      "wins": 672,
+      "losses": 402,
       "pushes": 7
     },
     "settled": 1081,
@@ -109,7 +109,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Elite TE averaging 73.2 recYds/game with 8.4 targets, dome conditions favor consistent passing volume.",
+        "rationale": "Kelce averages 73.2 recYds with 8.4 targets/gm, Mahomes' top security blanket in biggest games, dome conditions ideal for passing game.",
         "season": 2024,
         "week": 22
       },
@@ -120,7 +120,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Leads KC targets at 9.3/game averaging 74 recYds, dome game neutralizes weather variance.",
+        "rationale": "Hopkins averages 74.1 recYds on 9.3 targets/gm, heavy target share in KC passing attack, dome aids consistent route running.",
         "season": 2024,
         "week": 22
       },
@@ -131,7 +131,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Averaging 75 recYds on 7.6 targets/game, big-play threat likely to see downfield shots in a close high-profile matchup.",
+        "rationale": "Brown averages 75.1 recYds on 7.6 targets, clear #1 option even in run-heavy offense; dome negates weather concerns.",
         "season": 2024,
         "week": 22
       },
@@ -142,7 +142,7 @@
         "threshold": 50,
         "side": "over",
         "result": "win",
-        "rationale": "Season avg 63.9 yds on steady 7 targets/g, consistent WR2 role in high-powered PHI offense.",
+        "rationale": "Smith averages 63.9 recYds on consistent 7.0 targets, strong WR2 role creates volume in a likely competitive, pass-tolerant game script.",
         "season": 2024,
         "week": 22
       },
@@ -153,7 +153,7 @@
         "threshold": 250,
         "side": "under",
         "result": "win",
-        "rationale": "Run-first QB averaging only 193.5 pass yds/game with 41 rush yds, run-heavy scheme behind Barkley limits volume.",
+        "rationale": "Hurts season avg only 193.6 passYds, run-heavy scheme with Barkley; KC D forces limited dropbacks, well below threshold historically.",
         "season": 2024,
         "week": 22
       },
@@ -164,7 +164,7 @@
         "threshold": 1.5,
         "side": "over",
         "result": "win",
-        "rationale": "Season avg 2.18 TDs/game, strong red-zone weapons (Kelce, Hopkins) in a dome environment.",
+        "rationale": "Mahomes averages 2.18 TD/gm; in dome with no weather issues, red-zone efficiency likely holds vs a solid but not dominant TD-defense.",
         "season": 2024,
         "week": 22
       },
@@ -184,9 +184,9 @@
         "team": "KC",
         "stat": "passYds",
         "threshold": 250,
-        "side": "over",
-        "result": "win",
-        "rationale": "Elite dome passer averaging 287 yds/game; no weather impact, high-stakes game should stay pass-heavy if trailing.",
+        "side": "under",
+        "result": "loss",
+        "rationale": "PHI defense elite (PA 358/20gms ~17.9 ppg), dome neutralizes weather; tough secondary likely limits volume below season avg 287.",
         "season": 2024,
         "week": 22
       }
