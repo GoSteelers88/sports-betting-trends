@@ -1,60 +1,37 @@
 {
-  "generatedAt": "2026-12-08T07:53:48.614Z",
+  "generatedAt": "2026-12-09T00:42:17.723Z",
   "source": "nhl-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 10,
+  "recordCount": 12,
   "errors": [
     "unmodeled: Hamilton Havoc @ Toronto Sceptres (fd_36401338)",
     "unmodeled: Ottawa Charge @ Boston Fleet (fd_36401339)",
+    "unmodeled: Toronto Maple Leafs @ Dallas Stars (fd_36400573)",
     "unmodeled: Seattle Torrent @ San Jose Sea Lions (fd_36401340)",
     "unmodeled: Minnesota Frost @ Vegas Vanguards (fd_36408644)"
   ],
   "data": {
-    "generatedAt": "2026-12-08T07:53:48.614Z",
+    "generatedAt": "2026-12-09T00:42:17.723Z",
     "constants": {
       "goalDiffToMargin": 0.5,
       "homeIceBonus": 0.2,
       "logisticSlope": 0.3
     },
     "teamCount": 31,
-    "gameCount": 14,
+    "gameCount": 17,
     "results": [
-      {
-        "eventId": "fd_36400567",
-        "homeTeam": "Ottawa Senators",
-        "awayTeam": "Anaheim Ducks",
-        "homeWinProb": 0.539,
-        "awayWinProb": 0.461,
-        "expectedMargin": 0.52,
-        "homeNetRtg": 0.2857142857142857,
-        "awayNetRtg": -0.35714285714285715,
-        "calibrated": false,
-        "startTime": "2026-12-09T00:00:00.000Z"
-      },
-      {
-        "eventId": "fd_36400570",
-        "homeTeam": "Montreal Canadiens",
-        "awayTeam": "Vegas Golden Knights",
-        "homeWinProb": 0.5101,
-        "awayWinProb": 0.4899,
-        "expectedMargin": 0.13,
-        "homeNetRtg": -0.21428571428571427,
-        "awayNetRtg": -0.08333333333333333,
-        "calibrated": false,
-        "startTime": "2026-12-09T00:00:00.000Z"
-      },
       {
         "eventId": "fd_36400571",
         "homeTeam": "Carolina Hurricanes",
         "awayTeam": "New York Rangers",
-        "homeWinProb": 0.6406,
-        "awayWinProb": 0.3594,
-        "expectedMargin": 1.93,
+        "homeWinProb": 0.6378,
+        "awayWinProb": 0.3622,
+        "expectedMargin": 1.89,
         "homeNetRtg": 2.272727272727273,
-        "awayNetRtg": -1.1818181818181819,
+        "awayNetRtg": -1.1,
         "calibrated": false,
-        "startTime": "2026-12-09T00:00:00.000Z"
+        "startTime": "2026-12-09T00:07:00.000Z"
       },
       {
         "eventId": "fd_36400572",
@@ -66,19 +43,43 @@
         "homeNetRtg": 0.5454545454545454,
         "awayNetRtg": 1.5714285714285714,
         "calibrated": false,
-        "startTime": "2026-12-09T00:00:00.000Z"
+        "startTime": "2026-12-09T00:08:00.000Z"
+      },
+      {
+        "eventId": "fd_36400570",
+        "homeTeam": "Montreal Canadiens",
+        "awayTeam": "Vegas Golden Knights",
+        "homeWinProb": 0.5101,
+        "awayWinProb": 0.4899,
+        "expectedMargin": 0.13,
+        "homeNetRtg": -0.21428571428571427,
+        "awayNetRtg": -0.08333333333333333,
+        "calibrated": false,
+        "startTime": "2026-12-09T00:09:00.000Z"
+      },
+      {
+        "eventId": "fd_36400567",
+        "homeTeam": "Ottawa Senators",
+        "awayTeam": "Anaheim Ducks",
+        "homeWinProb": 0.5515,
+        "awayWinProb": 0.4485,
+        "expectedMargin": 0.69,
+        "homeNetRtg": 0.2857142857142857,
+        "awayNetRtg": -0.6923076923076923,
+        "calibrated": false,
+        "startTime": "2026-12-09T00:10:00.000Z"
       },
       {
         "eventId": "fd_36400575",
         "homeTeam": "Winnipeg Jets",
         "awayTeam": "Philadelphia Flyers",
-        "homeWinProb": 0.5417,
-        "awayWinProb": 0.4583,
-        "expectedMargin": 0.56,
-        "homeNetRtg": 0,
+        "homeWinProb": 0.5541,
+        "awayWinProb": 0.4459,
+        "expectedMargin": 0.72,
+        "homeNetRtg": 0.3333333333333333,
         "awayNetRtg": -0.7142857142857143,
         "calibrated": false,
-        "startTime": "2026-12-09T00:00:00.000Z"
+        "startTime": "2026-12-09T00:16:00.000Z"
       },
       {
         "eventId": "fd_36400566",
@@ -90,19 +91,7 @@
         "homeNetRtg": -1.0833333333333333,
         "awayNetRtg": -1.6363636363636365,
         "calibrated": false,
-        "startTime": "2026-12-09T00:30:00.000Z"
-      },
-      {
-        "eventId": "fd_36400564",
-        "homeTeam": "Calgary Flames",
-        "awayTeam": "Nashville Predators",
-        "homeWinProb": 0.5158,
-        "awayWinProb": 0.4842,
-        "expectedMargin": 0.21,
-        "homeNetRtg": -0.6153846153846154,
-        "awayNetRtg": -0.6363636363636364,
-        "calibrated": false,
-        "startTime": "2026-12-09T01:00:00.000Z"
+        "startTime": "2026-12-09T00:40:00.000Z"
       },
       {
         "eventId": "fd_36400569",
@@ -114,7 +103,7 @@
         "homeNetRtg": 0.8,
         "awayNetRtg": 1.3571428571428572,
         "calibrated": false,
-        "startTime": "2026-12-09T01:00:00.000Z"
+        "startTime": "2026-12-09T01:08:00.000Z"
       },
       {
         "eventId": "fd_36400574",
@@ -126,19 +115,55 @@
         "homeNetRtg": 0.5333333333333333,
         "awayNetRtg": 0.2857142857142857,
         "calibrated": false,
-        "startTime": "2026-12-09T01:00:00.000Z"
+        "startTime": "2026-12-09T01:09:00.000Z"
+      },
+      {
+        "eventId": "fd_36400564",
+        "homeTeam": "Calgary Flames",
+        "awayTeam": "Nashville Predators",
+        "homeWinProb": 0.5158,
+        "awayWinProb": 0.4842,
+        "expectedMargin": 0.21,
+        "homeNetRtg": -0.6153846153846154,
+        "awayNetRtg": -0.6363636363636364,
+        "calibrated": false,
+        "startTime": "2026-12-09T01:10:00.000Z"
       },
       {
         "eventId": "fd_36400563",
         "homeTeam": "San Jose Sharks",
         "awayTeam": "Seattle Kraken",
-        "homeWinProb": 0.5208,
-        "awayWinProb": 0.4792,
-        "expectedMargin": 0.28,
+        "homeWinProb": 0.5374,
+        "awayWinProb": 0.4626,
+        "expectedMargin": 0.5,
         "homeNetRtg": -0.8461538461538461,
-        "awayNetRtg": -1,
+        "awayNetRtg": -1.4444444444444444,
         "calibrated": false,
-        "startTime": "2026-12-09T03:00:00.000Z"
+        "startTime": "2026-12-09T03:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36400562",
+        "homeTeam": "New Jersey Devils",
+        "awayTeam": "Detroit Red Wings",
+        "homeWinProb": 0.5928,
+        "awayWinProb": 0.4072,
+        "expectedMargin": 1.25,
+        "homeNetRtg": 1.6428571428571428,
+        "awayNetRtg": -0.46153846153846156,
+        "calibrated": false,
+        "startTime": "2026-12-10T00:00:00.000Z"
+      },
+      {
+        "eventId": "fd_36400568",
+        "homeTeam": "Los Angeles Kings",
+        "awayTeam": "San Jose Sharks",
+        "homeWinProb": 0.5567,
+        "awayWinProb": 0.4433,
+        "expectedMargin": 0.76,
+        "homeNetRtg": -0.6153846153846154,
+        "awayNetRtg": -1.7333333333333334,
+        "calibrated": false,
+        "startTime": "2026-12-10T02:30:00.000Z"
       }
     ]
   }
