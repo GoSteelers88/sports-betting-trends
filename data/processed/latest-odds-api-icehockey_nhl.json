@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-09T07:10:24.720Z",
+  "fetchedAt": "2026-12-10T05:08:03.294Z",
   "league": "icehockey_nhl",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 7,
+  "eventCount": 16,
   "sampleEvent": {
-    "id": "fd_36400562",
+    "id": "fd_36400568",
     "sport_key": "icehockey_nhl",
-    "commence_time": "2026-12-10T00:00:00.000Z",
-    "home_team": "New Jersey Devils",
-    "away_team": "Detroit Red Wings"
+    "commence_time": "2026-12-10T02:48:00.000Z",
+    "home_team": "Los Angeles Kings",
+    "away_team": "San Jose Sharks"
   },
   "events": [
     {
-      "id": "fd_36400562",
+      "id": "fd_36400568",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-10T00:00:00.000Z",
-      "home_team": "New Jersey Devils",
-      "away_team": "Detroit Red Wings",
+      "commence_time": "2026-12-10T02:48:00.000Z",
+      "home_team": "Los Angeles Kings",
+      "away_team": "San Jose Sharks",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -28,11 +28,70 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Detroit Red Wings",
+                  "name": "San Jose Sharks",
+                  "price": 7500
+                },
+                {
+                  "name": "Los Angeles Kings",
+                  "price": -100000
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "San Jose Sharks",
+                  "price": -160,
+                  "point": 3.5
+                },
+                {
+                  "name": "Los Angeles Kings",
+                  "price": 122,
+                  "point": -3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -245,
+                  "point": 7.5
+                },
+                {
+                  "name": "Under",
+                  "price": 182,
+                  "point": 7.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400582",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Winnipeg Jets",
+      "away_team": "Chicago Blackhawks",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Blackhawks",
                   "price": 184
                 },
                 {
-                  "name": "New Jersey Devils",
+                  "name": "Winnipeg Jets",
                   "price": -225
                 }
               ]
@@ -41,13 +100,13 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Detroit Red Wings",
-                  "price": -140,
+                  "name": "Chicago Blackhawks",
+                  "price": -142,
                   "point": 1.5
                 },
                 {
-                  "name": "New Jersey Devils",
-                  "price": 114,
+                  "name": "Winnipeg Jets",
+                  "price": 116,
                   "point": -1.5
                 }
               ]
@@ -68,65 +127,16 @@
               ]
             }
           ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Detroit Red Wings",
-                  "price": -142,
-                  "point": 1.5
-                },
-                {
-                  "name": "New Jersey Devils",
-                  "price": 122,
-                  "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Detroit Red Wings",
-                  "price": 180
-                },
-                {
-                  "name": "New Jersey Devils",
-                  "price": -220
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 6
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 6
-                }
-              ]
-            }
-          ]
         }
       ]
     },
     {
-      "id": "fd_36401339",
+      "id": "fd_36400583",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-10T00:00:12.000Z",
-      "home_team": "Boston Fleet",
-      "away_team": "Ottawa Charge",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "New York Islanders",
+      "away_team": "Calgary Flames",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -136,11 +146,70 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Ottawa Charge",
+                  "name": "Calgary Flames",
+                  "price": 142
+                },
+                {
+                  "name": "New York Islanders",
+                  "price": -172
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Calgary Flames",
+                  "price": -188,
+                  "point": 1.5
+                },
+                {
+                  "name": "New York Islanders",
+                  "price": 148,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -134,
+                  "point": 5.5
+                },
+                {
+                  "name": "Under",
+                  "price": 110,
+                  "point": 5.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400584",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Tampa Bay Lightning",
+      "away_team": "Boston Bruins",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Boston Bruins",
                   "price": 125
                 },
                 {
-                  "name": "Boston Fleet",
+                  "name": "Tampa Bay Lightning",
                   "price": -150
                 }
               ]
@@ -149,13 +218,13 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Ottawa Charge",
-                  "price": -250,
+                  "name": "Boston Bruins",
+                  "price": -200,
                   "point": 1.5
                 },
                 {
-                  "name": "Boston Fleet",
-                  "price": 198,
+                  "name": "Tampa Bay Lightning",
+                  "price": 158,
                   "point": -1.5
                 }
               ]
@@ -165,13 +234,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -144,
-                  "point": 3.5
+                  "price": -130,
+                  "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": 118,
-                  "point": 3.5
+                  "price": 106,
+                  "point": 5.5
                 }
               ]
             }
@@ -180,12 +249,12 @@
       ]
     },
     {
-      "id": "fd_36400573",
+      "id": "fd_36400585",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-10T00:30:00.000Z",
-      "home_team": "Dallas Stars",
-      "away_team": "Toronto Maple Leafs",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Columbus Blue Jackets",
+      "away_team": "Minnesota Wild",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -195,12 +264,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Toronto Maple Leafs",
-                  "price": 158
+                  "name": "Minnesota Wild",
+                  "price": -152
                 },
                 {
-                  "name": "Dallas Stars",
-                  "price": -192
+                  "name": "Columbus Blue Jackets",
+                  "price": 126
                 }
               ]
             },
@@ -208,171 +277,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Toronto Maple Leafs",
-                  "price": -164,
-                  "point": 1.5
-                },
-                {
-                  "name": "Dallas Stars",
-                  "price": 134,
+                  "name": "Minnesota Wild",
+                  "price": 168,
                   "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -128,
-                  "point": 5.5
                 },
                 {
-                  "name": "Under",
-                  "price": 104,
-                  "point": 5.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Toronto Maple Leafs",
-                  "price": -163,
+                  "name": "Columbus Blue Jackets",
+                  "price": -210,
                   "point": 1.5
-                },
-                {
-                  "name": "Dallas Stars",
-                  "price": 137,
-                  "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Toronto Maple Leafs",
-                  "price": 160
-                },
-                {
-                  "name": "Dallas Stars",
-                  "price": -185
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 102,
-                  "point": 6
-                },
-                {
-                  "name": "Under",
-                  "price": -122,
-                  "point": 6
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36400568",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-10T02:30:00.000Z",
-      "home_team": "Los Angeles Kings",
-      "away_team": "San Jose Sharks",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "San Jose Sharks",
-                  "price": 176
-                },
-                {
-                  "name": "Los Angeles Kings",
-                  "price": -215
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "San Jose Sharks",
-                  "price": -150,
-                  "point": 1.5
-                },
-                {
-                  "name": "Los Angeles Kings",
-                  "price": 122,
-                  "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 102,
-                  "point": 6.5
-                },
-                {
-                  "name": "Under",
-                  "price": -124,
-                  "point": 6.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "San Jose Sharks",
-                  "price": -142,
-                  "point": 1.5
-                },
-                {
-                  "name": "Los Angeles Kings",
-                  "price": 122,
-                  "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "San Jose Sharks",
-                  "price": 178
-                },
-                {
-                  "name": "Los Angeles Kings",
-                  "price": -215
                 }
               ]
             },
@@ -382,12 +294,12 @@
                 {
                   "name": "Over",
                   "price": -122,
-                  "point": 6
+                  "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": 102,
-                  "point": 6
+                  "price": 100,
+                  "point": 5.5
                 }
               ]
             }
@@ -396,12 +308,12 @@
       ]
     },
     {
-      "id": "fd_36401340",
+      "id": "fd_36400587",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
-      "commence_time": "2026-12-10T03:00:49.000Z",
-      "home_team": "San Jose Sea Lions",
-      "away_team": "Seattle Torrent",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Ottawa Senators",
+      "away_team": "Vegas Golden Knights",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -411,12 +323,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Seattle Torrent",
-                  "price": -102
+                  "name": "Vegas Golden Knights",
+                  "price": 106
                 },
                 {
-                  "name": "San Jose Sea Lions",
-                  "price": -118
+                  "name": "Ottawa Senators",
+                  "price": -128
                 }
               ]
             },
@@ -424,13 +336,72 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Seattle Torrent",
-                  "price": -300,
+                  "name": "Vegas Golden Knights",
+                  "price": -260,
                   "point": 1.5
                 },
                 {
-                  "name": "San Jose Sea Lions",
-                  "price": 235,
+                  "name": "Ottawa Senators",
+                  "price": 205,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -122,
+                  "point": 5.5
+                },
+                {
+                  "name": "Under",
+                  "price": 100,
+                  "point": 5.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400588",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Montreal Canadiens",
+      "away_team": "Anaheim Ducks",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Anaheim Ducks",
+                  "price": 134
+                },
+                {
+                  "name": "Montreal Canadiens",
+                  "price": -162
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Anaheim Ducks",
+                  "price": -176,
+                  "point": 1.5
+                },
+                {
+                  "name": "Montreal Canadiens",
+                  "price": 142,
                   "point": -1.5
                 }
               ]
@@ -441,12 +412,307 @@
                 {
                   "name": "Over",
                   "price": -138,
-                  "point": 4.5
+                  "point": 6.5
                 },
                 {
                   "name": "Under",
                   "price": 112,
-                  "point": 4.5
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400589",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Florida Panthers",
+      "away_team": "Pittsburgh Penguins",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Penguins",
+                  "price": 146
+                },
+                {
+                  "name": "Florida Panthers",
+                  "price": -178
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Pittsburgh Penguins",
+                  "price": -168,
+                  "point": 1.5
+                },
+                {
+                  "name": "Florida Panthers",
+                  "price": 136,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -112,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -108,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400590",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T00:00:00.000Z",
+      "home_team": "Buffalo Sabres",
+      "away_team": "Edmonton Oilers",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Edmonton Oilers",
+                  "price": -120
+                },
+                {
+                  "name": "Buffalo Sabres",
+                  "price": 100
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Edmonton Oilers",
+                  "price": 205,
+                  "point": -1.5
+                },
+                {
+                  "name": "Buffalo Sabres",
+                  "price": -260,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -102,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -120,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400581",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T02:00:00.000Z",
+      "home_team": "Utah Mammoth",
+      "away_team": "St. Louis Blues",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "St. Louis Blues",
+                  "price": 108
+                },
+                {
+                  "name": "Utah Mammoth",
+                  "price": -130
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "St. Louis Blues",
+                  "price": -240,
+                  "point": 1.5
+                },
+                {
+                  "name": "Utah Mammoth",
+                  "price": 190,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -102,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -120,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400586",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T02:00:00.000Z",
+      "home_team": "Vancouver Canucks",
+      "away_team": "Nashville Predators",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Nashville Predators",
+                  "price": -230
+                },
+                {
+                  "name": "Vancouver Canucks",
+                  "price": 188
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Nashville Predators",
+                  "price": 110,
+                  "point": -1.5
+                },
+                {
+                  "name": "Vancouver Canucks",
+                  "price": -134,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -106,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -114,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36400580",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-11T02:30:00.000Z",
+      "home_team": "Seattle Kraken",
+      "away_team": "Washington Capitals",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Washington Capitals",
+                  "price": -178
+                },
+                {
+                  "name": "Seattle Kraken",
+                  "price": 146
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Washington Capitals",
+                  "price": 136,
+                  "point": -1.5
+                },
+                {
+                  "name": "Seattle Kraken",
+                  "price": -168,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -122,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": 100,
+                  "point": 6.5
                 }
               ]
             }
@@ -471,11 +737,11 @@
               "outcomes": [
                 {
                   "name": "Minnesota Frost",
-                  "price": -115
+                  "price": -125
                 },
                 {
                   "name": "Vegas Vanguards",
-                  "price": -104
+                  "price": 104
                 }
               ]
             },
@@ -484,12 +750,12 @@
               "outcomes": [
                 {
                   "name": "Minnesota Frost",
-                  "price": 235,
+                  "price": 225,
                   "point": -1.5
                 },
                 {
                   "name": "Vegas Vanguards",
-                  "price": -300,
+                  "price": -290,
                   "point": 1.5
                 }
               ]
@@ -530,11 +796,11 @@
               "outcomes": [
                 {
                   "name": "New York Sirens",
-                  "price": 114
+                  "price": 120
                 },
                 {
                   "name": "Detroit Clutch",
-                  "price": -137
+                  "price": -144
                 }
               ]
             },
@@ -543,12 +809,12 @@
               "outcomes": [
                 {
                   "name": "New York Sirens",
-                  "price": -260,
+                  "price": -250,
                   "point": 1.5
                 },
                 {
                   "name": "Detroit Clutch",
-                  "price": 205,
+                  "price": 198,
                   "point": -1.5
                 }
               ]
@@ -558,12 +824,130 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -132,
+                  "price": -122,
                   "point": 4.5
                 },
                 {
                   "name": "Under",
-                  "price": 108,
+                  "price": 100,
+                  "point": 4.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36408646",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-12T19:00:00.000Z",
+      "home_team": "Montreal Victoire",
+      "away_team": "San Jose Sea Lions",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "San Jose Sea Lions",
+                  "price": 146
+                },
+                {
+                  "name": "Montreal Victoire",
+                  "price": -176
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "San Jose Sea Lions",
+                  "price": -215,
+                  "point": 1.5
+                },
+                {
+                  "name": "Montreal Victoire",
+                  "price": 172,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 116,
+                  "point": 4.5
+                },
+                {
+                  "name": "Under",
+                  "price": -142,
+                  "point": 4.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36408647",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-13T00:00:00.000Z",
+      "home_team": "Toronto Sceptres",
+      "away_team": "Boston Fleet",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Boston Fleet",
+                  "price": -125
+                },
+                {
+                  "name": "Toronto Sceptres",
+                  "price": 104
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Boston Fleet",
+                  "price": 235,
+                  "point": -1.5
+                },
+                {
+                  "name": "Toronto Sceptres",
+                  "price": -300,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 100,
+                  "point": 4.5
+                },
+                {
+                  "name": "Under",
+                  "price": -122,
                   "point": 4.5
                 }
               ]
