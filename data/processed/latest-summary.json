@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:03:06.771Z",
+  "generatedAt": "2026-12-14T10:14:07.578Z",
   "ready": true,
   "recordsIngested": 3405,
   "recordsCompleted": 3405,
@@ -7785,9 +7785,9 @@
       "matchup": "New York Knicks at Houston Rockets",
       "pickTeam": "Houston Rockets",
       "opponent": "New York Knicks",
-      "spread": -4.5,
+      "spread": -4.3,
       "modelSpread": -5.2,
-      "line": "Houston Rockets -4.5",
+      "line": "Houston Rockets -4.3",
       "score": 65,
       "confidence": 60,
       "rationaleSignals": [
@@ -7795,7 +7795,8 @@
         "ATS edge unavailable (limited ATS sample)",
         "History sample Houston Rockets: 12 games (mapped Rockets) vs New York Knicks: 0 games",
         "Home court (+2.5 pt adjustment)",
-        "Rest: Houston Rockets 2d rest vs New York Knicks ?"
+        "Rest: Houston Rockets 2d rest vs New York Knicks ?",
+        "2 books: avg -4.2, variance 0.06 (tight consensus)"
       ],
       "momentumEdge": 0.6,
       "atsEdge": null,
@@ -7814,9 +7815,9 @@
       "matchup": "Miami Heat at Chicago Bulls",
       "pickTeam": "Miami Heat",
       "opponent": "Chicago Bulls",
-      "spread": -7.5,
-      "modelSpread": 2,
-      "line": "Miami Heat -7.5",
+      "spread": -7.8,
+      "modelSpread": 2.5,
+      "line": "Miami Heat -7.8",
       "score": 63,
       "confidence": 60,
       "rationaleSignals": [
@@ -7825,7 +7826,8 @@
         "History sample Miami Heat: 11 games (mapped Heat) vs Chicago Bulls: 12 games",
         "Away (+-2.5 pt adjustment)",
         "Rest: Miami Heat 2d rest vs Chicago Bulls 2d rest",
-        "Market line -7.5, model estimate +2 (regression to mean)"
+        "2 books: avg -7.7, variance 0.06 (tight consensus)",
+        "Market line -7.8, model estimate +2.5 (regression to mean)"
       ],
       "momentumEdge": 0.4,
       "atsEdge": -0.1,
@@ -7874,17 +7876,18 @@
       "matchup": "Washington Wizards at Boston Celtics",
       "pickTeam": "Boston Celtics",
       "opponent": "Washington Wizards",
-      "spread": -11.5,
+      "spread": -10.5,
       "modelSpread": -8.9,
-      "line": "Boston Celtics -11.5",
-      "score": 60,
-      "confidence": 59,
+      "line": "Boston Celtics -10.5",
+      "score": 61,
+      "confidence": 60,
       "rationaleSignals": [
         "Momentum edge +0.40 (last-10 trend proxy)",
         "ATS edge +0.000",
         "History sample Boston Celtics: 14 games (mapped Celtics) vs Washington Wizards: 12 games",
         "Home court (+2.5 pt adjustment)",
-        "Rest: Boston Celtics 2d rest vs Washington Wizards 2d rest"
+        "Rest: Boston Celtics 2d rest vs Washington Wizards 2d rest",
+        "2 books: avg -10.5, variance 0 (tight consensus)"
       ],
       "momentumEdge": 0.4,
       "atsEdge": 0,
@@ -7914,6 +7917,7 @@
         "History sample Dallas Mavericks: 10 games (mapped Mavericks) vs Milwaukee Bucks: 13 games",
         "Home court (+2.5 pt adjustment)",
         "Rest: Dallas Mavericks 4d rest vs Milwaukee Bucks 3d rest",
+        "2 books: avg -7.5, variance 0 (tight consensus)",
         "Market line -7.5, model estimate -11.8 (regression to mean)"
       ],
       "momentumEdge": 0.4,
@@ -7944,6 +7948,7 @@
         "History sample Atlanta Hawks: 11 games (mapped Hawks) vs Phoenix Suns: 13 games",
         "Away (+-2.5 pt adjustment)",
         "Rest: Atlanta Hawks 2d rest vs Phoenix Suns 2d rest",
+        "2 books: avg 2.5, variance 0 (tight consensus)",
         "Market line +2.5, model estimate -2.3 (regression to mean)"
       ],
       "momentumEdge": 0.8,
@@ -7964,7 +7969,7 @@
       "pickTeam": "Los Angeles Lakers",
       "opponent": "New Orleans Pelicans",
       "spread": -6.5,
-      "modelSpread": -7.9,
+      "modelSpread": -6.7,
       "line": "Los Angeles Lakers -6.5",
       "score": 59,
       "confidence": 54,
@@ -7973,7 +7978,8 @@
         "ATS edge unavailable (limited ATS sample)",
         "History sample Los Angeles Lakers: 11 games (mapped Lakers) vs New Orleans Pelicans: 0 games",
         "Home court (+2.5 pt adjustment)",
-        "Rest: Los Angeles Lakers 4d rest vs New Orleans Pelicans ?"
+        "Rest: Los Angeles Lakers 4d rest vs New Orleans Pelicans ?",
+        "2 books: avg -6.5, variance 0 (tight consensus)"
       ],
       "momentumEdge": 0.2,
       "atsEdge": null,
@@ -9013,7 +9019,7 @@
         "player": "Dee Alford",
         "team": "Buffalo Bills",
         "position": "CB",
-        "status": "Out",
+        "status": "Questionable",
         "injuryType": "Arm",
         "returnDate": "2026-12-19"
       },
@@ -9522,6 +9528,14 @@
         "returnDate": "2027-01-10"
       },
       {
+        "player": "Tucker Kraft",
+        "team": "Green Bay Packers",
+        "position": "TE",
+        "status": "Questionable",
+        "injuryType": "Knee",
+        "returnDate": "2026-12-20"
+      },
+      {
         "player": "Brandon Cisse",
         "team": "Green Bay Packers",
         "position": "CB",
@@ -9534,14 +9548,6 @@
         "team": "Green Bay Packers",
         "position": "DT",
         "status": "Questionable",
-        "injuryType": "Knee",
-        "returnDate": "2026-12-20"
-      },
-      {
-        "player": "Tucker Kraft",
-        "team": "Green Bay Packers",
-        "position": "TE",
-        "status": "Out",
         "injuryType": "Knee",
         "returnDate": "2026-12-20"
       },
@@ -9903,7 +9909,7 @@
         "position": "G",
         "status": "Questionable",
         "injuryType": "Head",
-        "returnDate": "2026-12-13"
+        "returnDate": "2026-12-20"
       },
       {
         "player": "Carter Runyon",
@@ -10186,14 +10192,6 @@
         "returnDate": "2026-12-20"
       },
       {
-        "player": "Trey Moore",
-        "team": "Miami Dolphins",
-        "position": "LB",
-        "status": "Injured Reserve",
-        "injuryType": "Ankle",
-        "returnDate": "2026-12-20"
-      },
-      {
         "player": "Josh Oliver",
         "team": "Minnesota Vikings",
         "position": "TE",
@@ -10407,7 +10405,7 @@
         "position": "WR",
         "status": "Questionable",
         "injuryType": "Knee",
-        "returnDate": "2026-12-13"
+        "returnDate": "2026-12-20"
       },
       {
         "player": "Theo Johnson",
