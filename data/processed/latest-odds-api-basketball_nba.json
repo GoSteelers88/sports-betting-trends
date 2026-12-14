@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-13T09:50:35.805Z",
+  "fetchedAt": "2026-12-14T05:06:04.108Z",
   "league": "basketball_nba",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 6,
+  "eventCount": 10,
   "sampleEvent": {
-    "id": "fd_36432287",
+    "id": "fd_36432461",
     "sport_key": "basketball_nba",
-    "commence_time": "2026-12-13T20:10:00.000Z",
-    "home_team": "Brooklyn Nets",
-    "away_team": "Boston Celtics"
+    "commence_time": "2026-12-15T00:10:00.000Z",
+    "home_team": "Detroit Pistons",
+    "away_team": "Brooklyn Nets"
   },
   "events": [
     {
-      "id": "fd_36432287",
+      "id": "fd_36432461",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-13T20:10:00.000Z",
-      "home_team": "Brooklyn Nets",
-      "away_team": "Boston Celtics",
+      "commence_time": "2026-12-15T00:10:00.000Z",
+      "home_team": "Detroit Pistons",
+      "away_team": "Brooklyn Nets",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -28,12 +28,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Boston Celtics",
-                  "price": -320
-                },
-                {
                   "name": "Brooklyn Nets",
                   "price": 260
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": -320
                 }
               ]
             },
@@ -41,14 +41,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Boston Celtics",
-                  "price": -114,
-                  "point": -8.5
+                  "name": "Brooklyn Nets",
+                  "price": -118,
+                  "point": 8.5
                 },
                 {
-                  "name": "Brooklyn Nets",
-                  "price": -106,
-                  "point": 8.5
+                  "name": "Detroit Pistons",
+                  "price": -104,
+                  "point": -8.5
                 }
               ]
             },
@@ -64,6 +64,65 @@
                   "name": "Under",
                   "price": -105,
                   "point": 211.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36432465",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-15T00:10:00.000Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Philadelphia 76ers",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Philadelphia 76ers",
+                  "price": -144
+                },
+                {
+                  "name": "Orlando Magic",
+                  "price": 122
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Philadelphia 76ers",
+                  "price": -106,
+                  "point": -2.5
+                },
+                {
+                  "name": "Orlando Magic",
+                  "price": -114,
+                  "point": 2.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 210.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 210.5
                 }
               ]
             }
@@ -77,14 +136,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Boston Celtics",
+                  "name": "Philadelphia 76ers",
                   "price": -115,
-                  "point": -8
+                  "point": -2
                 },
                 {
-                  "name": "Brooklyn Nets",
+                  "name": "Orlando Magic",
                   "price": -105,
-                  "point": 8
+                  "point": 2
                 }
               ]
             },
@@ -92,12 +151,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Boston Celtics",
-                  "price": -290
+                  "name": "Philadelphia 76ers",
+                  "price": -135
                 },
                 {
-                  "name": "Brooklyn Nets",
-                  "price": 240
+                  "name": "Orlando Magic",
+                  "price": 115
                 }
               ]
             },
@@ -107,12 +166,12 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 212.5
+                  "point": 210.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 212.5
+                  "point": 210.5
                 }
               ]
             }
@@ -121,11 +180,11 @@
       ]
     },
     {
-      "id": "fd_36432289",
+      "id": "fd_36432471",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-13T20:40:00.000Z",
-      "home_team": "Oklahoma City Thunder",
+      "commence_time": "2026-12-15T00:10:00.000Z",
+      "home_team": "Charlotte Hornets",
       "away_team": "Toronto Raptors",
       "bookmakers": [
         {
@@ -137,11 +196,11 @@
               "outcomes": [
                 {
                   "name": "Toronto Raptors",
-                  "price": 150
+                  "price": -118
                 },
                 {
-                  "name": "Oklahoma City Thunder",
-                  "price": -178
+                  "name": "Charlotte Hornets",
+                  "price": 100
                 }
               ]
             },
@@ -150,12 +209,356 @@
               "outcomes": [
                 {
                   "name": "Toronto Raptors",
+                  "price": -104,
+                  "point": -1.5
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": -118,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -106,
+                  "point": 210.5
+                },
+                {
+                  "name": "Under",
                   "price": -114,
+                  "point": 210.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36432469",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-15T00:40:00.000Z",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Washington Wizards",
+                  "price": 370
+                },
+                {
+                  "name": "Boston Celtics",
+                  "price": -480
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Washington Wizards",
+                  "price": -118,
+                  "point": 11.5
+                },
+                {
+                  "name": "Boston Celtics",
+                  "price": -104,
+                  "point": -11.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 212.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 212.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36432462",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-15T01:10:00.000Z",
+      "home_team": "Chicago Bulls",
+      "away_team": "Miami Heat",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Miami Heat",
+                  "price": -290
+                },
+                {
+                  "name": "Chicago Bulls",
+                  "price": 235
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Miami Heat",
+                  "price": -110,
+                  "point": -7.5
+                },
+                {
+                  "name": "Chicago Bulls",
+                  "price": -110,
+                  "point": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 235.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 235.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36432467",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-15T01:10:00.000Z",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Golden State Warriors",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Golden State Warriors",
+                  "price": -118
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 100
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Golden State Warriors",
+                  "price": -108,
+                  "point": -1.5
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": -112,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 223.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 223.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Golden State Warriors",
+                  "price": -110,
+                  "point": -1.5
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": -110,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Golden State Warriors",
+                  "price": -120
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 100
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 223.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 223.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36432468",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-15T01:10:00.000Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Milwaukee Bucks",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Milwaukee Bucks",
+                  "price": 235
+                },
+                {
+                  "name": "Dallas Mavericks",
+                  "price": -290
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Milwaukee Bucks",
+                  "price": -110,
+                  "point": 7.5
+                },
+                {
+                  "name": "Dallas Mavericks",
+                  "price": -110,
+                  "point": -7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 231.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 231.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36432464",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-15T01:40:00.000Z",
+      "home_team": "Houston Rockets",
+      "away_team": "New York Knicks",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "New York Knicks",
+                  "price": 152
+                },
+                {
+                  "name": "Houston Rockets",
+                  "price": -180
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "New York Knicks",
+                  "price": -110,
                   "point": 4.5
                 },
                 {
-                  "name": "Oklahoma City Thunder",
-                  "price": -106,
+                  "name": "Houston Rockets",
+                  "price": -110,
                   "point": -4.5
                 }
               ]
@@ -165,170 +568,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
-                  "point": 222.5
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 222.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Toronto Raptors",
-                  "price": -110,
-                  "point": 5
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": -110,
-                  "point": -5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Toronto Raptors",
-                  "price": 170
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": -200
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 222
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 222
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36432290",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-13T22:10:00.000Z",
-      "home_team": "Indiana Pacers",
-      "away_team": "Detroit Pistons",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Detroit Pistons",
-                  "price": 100
-                },
-                {
-                  "name": "Indiana Pacers",
-                  "price": -118
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Detroit Pistons",
-                  "price": -110,
-                  "point": 1.5
-                },
-                {
-                  "name": "Indiana Pacers",
-                  "price": -110,
-                  "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -105,
-                  "point": 218.5
-                },
-                {
-                  "name": "Under",
                   "price": -115,
-                  "point": 218.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Detroit Pistons",
-                  "price": -110,
-                  "point": 1.5
-                },
-                {
-                  "name": "Indiana Pacers",
-                  "price": -110,
-                  "point": -1.5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Detroit Pistons",
-                  "price": 100
-                },
-                {
-                  "name": "Indiana Pacers",
-                  "price": -120
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 218
+                  "point": 211.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 218
+                  "price": -105,
+                  "point": 211.5
                 }
               ]
             }
@@ -337,12 +583,12 @@
       ]
     },
     {
-      "id": "fd_36432291",
+      "id": "fd_36432470",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-13T23:10:00.000Z",
-      "home_team": "Chicago Bulls",
-      "away_team": "Houston Rockets",
+      "commence_time": "2026-12-15T02:10:00.000Z",
+      "home_team": "Phoenix Suns",
+      "away_team": "Atlanta Hawks",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -352,12 +598,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Houston Rockets",
-                  "price": -430
+                  "name": "Atlanta Hawks",
+                  "price": 124
                 },
                 {
-                  "name": "Chicago Bulls",
-                  "price": 340
+                  "name": "Phoenix Suns",
+                  "price": -146
                 }
               ]
             },
@@ -365,14 +611,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Houston Rockets",
+                  "name": "Atlanta Hawks",
                   "price": -110,
-                  "point": -10.5
+                  "point": 2.5
                 },
                 {
-                  "name": "Chicago Bulls",
+                  "name": "Phoenix Suns",
                   "price": -110,
-                  "point": 10.5
+                  "point": -2.5
                 }
               ]
             },
@@ -381,170 +627,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -114,
-                  "point": 225.5
-                },
-                {
-                  "name": "Under",
                   "price": -106,
-                  "point": 225.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Houston Rockets",
-                  "price": -110,
-                  "point": -10.5
-                },
-                {
-                  "name": "Chicago Bulls",
-                  "price": -110,
-                  "point": 10.5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Houston Rockets",
-                  "price": -435
-                },
-                {
-                  "name": "Chicago Bulls",
-                  "price": 325
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 227
+                  "point": 222.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 227
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36432292",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-14T00:10:00.000Z",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Los Angeles Clippers",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Clippers",
-                  "price": 184
-                },
-                {
-                  "name": "San Antonio Spurs",
-                  "price": -220
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Clippers",
-                  "price": -106,
-                  "point": 6.5
-                },
-                {
-                  "name": "San Antonio Spurs",
                   "price": -114,
-                  "point": -6.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -105,
                   "point": 222.5
-                },
-                {
-                  "name": "Under",
-                  "price": -115,
-                  "point": 222.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Clippers",
-                  "price": -115,
-                  "point": 7
-                },
-                {
-                  "name": "San Antonio Spurs",
-                  "price": -105,
-                  "point": -7
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Clippers",
-                  "price": 205
-                },
-                {
-                  "name": "San Antonio Spurs",
-                  "price": -245
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -110,
-                  "point": 221
-                },
-                {
-                  "name": "Under",
-                  "price": -110,
-                  "point": 221
                 }
               ]
             }
@@ -553,11 +642,11 @@
       ]
     },
     {
-      "id": "fd_36432293",
+      "id": "fd_36432466",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-14T02:10:00.000Z",
-      "home_team": "Sacramento Kings",
+      "commence_time": "2026-12-15T03:10:00.000Z",
+      "home_team": "Los Angeles Lakers",
       "away_team": "New Orleans Pelicans",
       "bookmakers": [
         {
@@ -569,11 +658,11 @@
               "outcomes": [
                 {
                   "name": "New Orleans Pelicans",
-                  "price": -162
+                  "price": 235
                 },
                 {
-                  "name": "Sacramento Kings",
-                  "price": 136
+                  "name": "Los Angeles Lakers",
+                  "price": -290
                 }
               ]
             },
@@ -582,62 +671,13 @@
               "outcomes": [
                 {
                   "name": "New Orleans Pelicans",
-                  "price": -114,
-                  "point": -3.5
+                  "price": -104,
+                  "point": 6.5
                 },
                 {
-                  "name": "Sacramento Kings",
-                  "price": -106,
-                  "point": 3.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -114,
-                  "point": 230.5
-                },
-                {
-                  "name": "Under",
-                  "price": -106,
-                  "point": 230.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "bovada",
-          "title": "Bovada",
-          "markets": [
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "New Orleans Pelicans",
-                  "price": -105,
-                  "point": -4.5
-                },
-                {
-                  "name": "Sacramento Kings",
-                  "price": -115,
-                  "point": 4.5
-                }
-              ]
-            },
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "New Orleans Pelicans",
-                  "price": -170
-                },
-                {
-                  "name": "Sacramento Kings",
-                  "price": 145
+                  "name": "Los Angeles Lakers",
+                  "price": -118,
+                  "point": -6.5
                 }
               ]
             },
@@ -647,12 +687,12 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 231.5
+                  "point": 228.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 231.5
+                  "point": 228.5
                 }
               ]
             }
