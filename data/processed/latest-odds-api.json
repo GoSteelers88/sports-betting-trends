@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-15T14:46:22.846Z",
+  "fetchedAt": "2026-12-15T16:18:11.731Z",
   "leagues": "basketball_nba,basketball_wnba,baseball_mlb,icehockey_nhl,americanfootball_nfl",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 30,
+  "eventCount": 31,
   "sampleEvent": {
     "id": "fd_36433829",
     "sport_key": "basketball_nba",
@@ -29,11 +29,11 @@
               "outcomes": [
                 {
                   "name": "San Antonio Spurs",
-                  "price": -194
+                  "price": -196
                 },
                 {
                   "name": "Cleveland Cavaliers",
-                  "price": 162
+                  "price": 164
                 }
               ]
             },
@@ -57,13 +57,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -105,
-                  "point": 225.5
+                  "price": -112,
+                  "point": 224.5
                 },
                 {
                   "name": "Under",
-                  "price": -115,
-                  "point": 225.5
+                  "price": -108,
+                  "point": 224.5
                 }
               ]
             }
@@ -165,13 +165,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
-                  "point": 233.5
+                  "price": -108,
+                  "point": 234.5
                 },
                 {
                   "name": "Under",
-                  "price": -110,
-                  "point": 233.5
+                  "price": -112,
+                  "point": 234.5
                 }
               ]
             }
@@ -186,12 +186,12 @@
               "outcomes": [
                 {
                   "name": "Denver Nuggets",
-                  "price": -105,
+                  "price": -110,
                   "point": -2
                 },
                 {
                   "name": "Portland Trail Blazers",
-                  "price": -115,
+                  "price": -110,
                   "point": 2
                 }
               ]
@@ -201,11 +201,11 @@
               "outcomes": [
                 {
                   "name": "Denver Nuggets",
-                  "price": -125
+                  "price": -130
                 },
                 {
                   "name": "Portland Trail Blazers",
-                  "price": 105
+                  "price": 110
                 }
               ]
             },
@@ -215,12 +215,56 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 233
+                  "point": 234.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 233
+                  "point": 234.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv_34999195",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-16T00:00:00.000Z",
+      "home_team": "Home Goals",
+      "away_team": "Away Goals",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Away Goals",
+                  "price": 150
+                },
+                {
+                  "name": "Home Goals",
+                  "price": -175
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -105,
+                  "point": 69.5
+                },
+                {
+                  "name": "Under",
+                  "price": -115,
+                  "point": 69.5
                 }
               ]
             }
@@ -332,12 +376,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -104,
+                  "price": -105,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -118,
+                  "price": -115,
                   "point": 6.5
                 }
               ]
@@ -353,12 +397,12 @@
               "outcomes": [
                 {
                   "name": "New York Rangers",
-                  "price": -120,
+                  "price": -122,
                   "point": 1.5
                 },
                 {
                   "name": "New Jersey Devils",
-                  "price": 100,
+                  "price": 102,
                   "point": -1.5
                 }
               ]
@@ -368,11 +412,11 @@
               "outcomes": [
                 {
                   "name": "New York Rangers",
-                  "price": 205
+                  "price": 200
                 },
                 {
                   "name": "New Jersey Devils",
-                  "price": -245
+                  "price": -240
                 }
               ]
             },
@@ -381,12 +425,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -108,
+                  "price": -103,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -112,
+                  "price": -117,
                   "point": 6.5
                 }
               ]
@@ -451,6 +495,55 @@
               ]
             }
           ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Florida Panthers",
+                  "price": 215,
+                  "point": -1.5
+                },
+                {
+                  "name": "Boston Bruins",
+                  "price": -260,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Florida Panthers",
+                  "price": -120
+                },
+                {
+                  "name": "Boston Bruins",
+                  "price": 100
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -122,
+                  "point": 6
+                },
+                {
+                  "name": "Under",
+                  "price": 102,
+                  "point": 6
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -484,12 +577,12 @@
               "outcomes": [
                 {
                   "name": "Carolina Hurricanes",
-                  "price": -105,
+                  "price": -102,
                   "point": -1.5
                 },
                 {
                   "name": "Columbus Blue Jackets",
-                  "price": -115,
+                  "price": -120,
                   "point": 1.5
                 }
               ]
@@ -499,12 +592,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 110,
+                  "price": 104,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -134,
+                  "price": -128,
                   "point": 6.5
                 }
               ]
@@ -520,12 +613,12 @@
               "outcomes": [
                 {
                   "name": "Carolina Hurricanes",
-                  "price": -105,
+                  "price": -103,
                   "point": -1.5
                 },
                 {
                   "name": "Columbus Blue Jackets",
-                  "price": -115,
+                  "price": -117,
                   "point": 1.5
                 }
               ]
@@ -535,11 +628,11 @@
               "outcomes": [
                 {
                   "name": "Carolina Hurricanes",
-                  "price": -270
+                  "price": -250
                 },
                 {
                   "name": "Columbus Blue Jackets",
-                  "price": 220
+                  "price": 210
                 }
               ]
             },
@@ -579,11 +672,11 @@
               "outcomes": [
                 {
                   "name": "Tampa Bay Lightning",
-                  "price": -130
+                  "price": -126
                 },
                 {
                   "name": "Pittsburgh Penguins",
-                  "price": 108
+                  "price": 105
                 }
               ]
             },
@@ -592,12 +685,12 @@
               "outcomes": [
                 {
                   "name": "Tampa Bay Lightning",
-                  "price": 194,
+                  "price": 198,
                   "point": -1.5
                 },
                 {
                   "name": "Pittsburgh Penguins",
-                  "price": -245,
+                  "price": -250,
                   "point": 1.5
                 }
               ]
@@ -607,13 +700,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 112,
-                  "point": 6.5
+                  "price": -124,
+                  "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": -138,
-                  "point": 6.5
+                  "price": 102,
+                  "point": 5.5
                 }
               ]
             }
@@ -656,12 +749,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": 100,
                   "point": 6
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -120,
                   "point": 6
                 }
               ]
@@ -687,11 +780,11 @@
               "outcomes": [
                 {
                   "name": "Calgary Flames",
-                  "price": 132
+                  "price": 134
                 },
                 {
                   "name": "Buffalo Sabres",
-                  "price": -160
+                  "price": -162
                 }
               ]
             },
@@ -700,12 +793,12 @@
               "outcomes": [
                 {
                   "name": "Calgary Flames",
-                  "price": -194,
+                  "price": -192,
                   "point": 1.5
                 },
                 {
                   "name": "Buffalo Sabres",
-                  "price": 156,
+                  "price": 154,
                   "point": -1.5
                 }
               ]
@@ -715,12 +808,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 102,
+                  "price": -102,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -124,
+                  "price": -120,
                   "point": 6.5
                 }
               ]
@@ -736,12 +829,12 @@
               "outcomes": [
                 {
                   "name": "Calgary Flames",
-                  "price": -180,
+                  "price": -177,
                   "point": 1.5
                 },
                 {
                   "name": "Buffalo Sabres",
-                  "price": 155,
+                  "price": 153,
                   "point": -1.5
                 }
               ]
@@ -808,12 +901,12 @@
               "outcomes": [
                 {
                   "name": "Los Angeles Kings",
-                  "price": -290,
+                  "price": -280,
                   "point": 1.5
                 },
                 {
                   "name": "Detroit Red Wings",
-                  "price": 225,
+                  "price": 220,
                   "point": -1.5
                 }
               ]
@@ -844,12 +937,12 @@
               "outcomes": [
                 {
                   "name": "Los Angeles Kings",
-                  "price": 220,
+                  "price": 225,
                   "point": -1.5
                 },
                 {
                   "name": "Detroit Red Wings",
-                  "price": -270,
+                  "price": -275,
                   "point": 1.5
                 }
               ]
@@ -859,11 +952,11 @@
               "outcomes": [
                 {
                   "name": "Los Angeles Kings",
-                  "price": -115
+                  "price": -110
                 },
                 {
                   "name": "Detroit Red Wings",
-                  "price": -105
+                  "price": -110
                 }
               ]
             },
@@ -916,12 +1009,12 @@
               "outcomes": [
                 {
                   "name": "Toronto Maple Leafs",
-                  "price": -170,
+                  "price": -162,
                   "point": 1.5
                 },
                 {
                   "name": "Minnesota Wild",
-                  "price": 138,
+                  "price": 132,
                   "point": -1.5
                 }
               ]
@@ -952,12 +1045,12 @@
               "outcomes": [
                 {
                   "name": "Toronto Maple Leafs",
-                  "price": -155,
+                  "price": -160,
                   "point": 1.5
                 },
                 {
                   "name": "Minnesota Wild",
-                  "price": 133,
+                  "price": 135,
                   "point": -1.5
                 }
               ]
@@ -967,11 +1060,11 @@
               "outcomes": [
                 {
                   "name": "Toronto Maple Leafs",
-                  "price": 160
+                  "price": 158
                 },
                 {
                   "name": "Minnesota Wild",
-                  "price": -185
+                  "price": -183
                 }
               ]
             },
@@ -1060,12 +1153,12 @@
               "outcomes": [
                 {
                   "name": "Winnipeg Jets",
-                  "price": -235,
+                  "price": -230,
                   "point": 1.5
                 },
                 {
                   "name": "St. Louis Blues",
-                  "price": 195,
+                  "price": 190,
                   "point": -1.5
                 }
               ]
@@ -1075,11 +1168,11 @@
               "outcomes": [
                 {
                   "name": "Winnipeg Jets",
-                  "price": 107
+                  "price": 110
                 },
                 {
                   "name": "St. Louis Blues",
-                  "price": -128
+                  "price": -130
                 }
               ]
             },
@@ -1227,11 +1320,11 @@
               "outcomes": [
                 {
                   "name": "New York Islanders",
-                  "price": 104
+                  "price": 100
                 },
                 {
                   "name": "Utah Mammoth",
-                  "price": -125
+                  "price": -120
                 }
               ]
             },
@@ -1240,12 +1333,12 @@
               "outcomes": [
                 {
                   "name": "New York Islanders",
-                  "price": -250,
+                  "price": -260,
                   "point": 1.5
                 },
                 {
                   "name": "Utah Mammoth",
-                  "price": 198,
+                  "price": 205,
                   "point": -1.5
                 }
               ]
@@ -1255,12 +1348,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 108,
+                  "price": 110,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -132,
+                  "price": -134,
                   "point": 6.5
                 }
               ]
@@ -1276,12 +1369,12 @@
               "outcomes": [
                 {
                   "name": "New York Islanders",
-                  "price": -245,
+                  "price": -250,
                   "point": 1.5
                 },
                 {
                   "name": "Utah Mammoth",
-                  "price": 205,
+                  "price": 210,
                   "point": -1.5
                 }
               ]
@@ -1291,11 +1384,11 @@
               "outcomes": [
                 {
                   "name": "New York Islanders",
-                  "price": 105
+                  "price": 102
                 },
                 {
                   "name": "Utah Mammoth",
-                  "price": -125
+                  "price": -122
                 }
               ]
             },
@@ -1443,11 +1536,11 @@
               "outcomes": [
                 {
                   "name": "San Francisco 49ers",
-                  "price": -800
+                  "price": -820
                 },
                 {
                   "name": "Los Angeles Chargers",
-                  "price": 560
+                  "price": 570
                 }
               ]
             },
@@ -1456,13 +1549,13 @@
               "outcomes": [
                 {
                   "name": "San Francisco 49ers",
-                  "price": -110,
-                  "point": -11.5
+                  "price": -115,
+                  "point": -10.5
                 },
                 {
                   "name": "Los Angeles Chargers",
-                  "price": -110,
-                  "point": 11.5
+                  "price": -105,
+                  "point": 10.5
                 }
               ]
             },
@@ -1492,13 +1585,13 @@
               "outcomes": [
                 {
                   "name": "San Francisco 49ers",
-                  "price": -115,
-                  "point": -11
+                  "price": -112,
+                  "point": -10.5
                 },
                 {
                   "name": "Los Angeles Chargers",
-                  "price": -105,
-                  "point": 11
+                  "price": -108,
+                  "point": 10.5
                 }
               ]
             },
@@ -1507,11 +1600,11 @@
               "outcomes": [
                 {
                   "name": "San Francisco 49ers",
-                  "price": -750
+                  "price": -700
                 },
                 {
                   "name": "Los Angeles Chargers",
-                  "price": 525
+                  "price": 500
                 }
               ]
             },
@@ -1520,12 +1613,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
+                  "price": -112,
                   "point": 50
                 },
                 {
                   "name": "Under",
-                  "price": -105,
+                  "price": -108,
                   "point": 50
                 }
               ]
@@ -1875,11 +1968,11 @@
               "outcomes": [
                 {
                   "name": "Jacksonville Jaguars",
-                  "price": 150
+                  "price": 148
                 },
                 {
                   "name": "Houston Texans",
-                  "price": -178
+                  "price": -176
                 }
               ]
             },
@@ -1903,13 +1996,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 100,
-                  "point": 43.5
+                  "price": -110,
+                  "point": 42.5
                 },
                 {
                   "name": "Under",
-                  "price": -120,
-                  "point": 43.5
+                  "price": -110,
+                  "point": 42.5
                 }
               ]
             }
@@ -1953,12 +2046,12 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 43.5
+                  "point": 42.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 43.5
+                  "point": 42.5
                 }
               ]
             }
@@ -2307,11 +2400,11 @@
               "outcomes": [
                 {
                   "name": "Atlanta Falcons",
-                  "price": 220
+                  "price": 198
                 },
                 {
                   "name": "Washington Commanders",
-                  "price": -270
+                  "price": -240
                 }
               ]
             },
@@ -2320,12 +2413,12 @@
               "outcomes": [
                 {
                   "name": "Atlanta Falcons",
-                  "price": -104,
+                  "price": -110,
                   "point": 5.5
                 },
                 {
                   "name": "Washington Commanders",
-                  "price": -116,
+                  "price": -110,
                   "point": -5.5
                 }
               ]
@@ -2415,11 +2508,11 @@
               "outcomes": [
                 {
                   "name": "Miami Dolphins",
-                  "price": 730
+                  "price": 750
                 },
                 {
                   "name": "Green Bay Packers",
-                  "price": -1150
+                  "price": -1200
                 }
               ]
             },
@@ -2443,12 +2536,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -115,
+                  "price": -110,
                   "point": 42.5
                 },
                 {
                   "name": "Under",
-                  "price": -105,
+                  "price": -110,
                   "point": 42.5
                 }
               ]
@@ -2464,12 +2557,12 @@
               "outcomes": [
                 {
                   "name": "Miami Dolphins",
-                  "price": -110,
+                  "price": -112,
                   "point": 13.5
                 },
                 {
                   "name": "Green Bay Packers",
-                  "price": -110,
+                  "price": -108,
                   "point": -13.5
                 }
               ]
@@ -2493,12 +2586,12 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 43.5
+                  "point": 42.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 43.5
+                  "point": 42.5
                 }
               ]
             }
@@ -2955,11 +3048,11 @@
               "outcomes": [
                 {
                   "name": "Detroit Lions",
-                  "price": 156
+                  "price": 160
                 },
                 {
                   "name": "Minnesota Vikings",
-                  "price": -186
+                  "price": -190
                 }
               ]
             },
@@ -3004,13 +3097,13 @@
               "outcomes": [
                 {
                   "name": "Detroit Lions",
-                  "price": -108,
-                  "point": 4
+                  "price": -110,
+                  "point": 3.5
                 },
                 {
                   "name": "Minnesota Vikings",
-                  "price": -112,
-                  "point": -4
+                  "price": -110,
+                  "point": -3.5
                 }
               ]
             },
@@ -3019,11 +3112,11 @@
               "outcomes": [
                 {
                   "name": "Detroit Lions",
-                  "price": 175
+                  "price": 167
                 },
                 {
                   "name": "Minnesota Vikings",
-                  "price": -210
+                  "price": -195
                 }
               ]
             },
@@ -3140,12 +3233,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -110,
+                  "price": -108,
                   "point": 39
                 },
                 {
                   "name": "Under",
-                  "price": -110,
+                  "price": -112,
                   "point": 39
                 }
               ]
