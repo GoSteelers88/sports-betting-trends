@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-16T07:01:23.432Z",
+  "fetchedAt": "2026-12-16T08:58:58.663Z",
   "league": "icehockey_nhl",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 7,
+  "eventCount": 8,
   "sampleEvent": {
     "id": "fd_36428225",
     "sport_key": "icehockey_nhl",
@@ -180,6 +180,65 @@
       ]
     },
     {
+      "id": "bv_35029395",
+      "sport_key": "icehockey_nhl",
+      "sport_title": "NHL",
+      "commence_time": "2026-12-17T00:37:00.000Z",
+      "home_team": "Home Goals",
+      "away_team": "Away Goals",
+      "bookmakers": [
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Away Goals",
+                  "price": 140,
+                  "point": 2.5
+                },
+                {
+                  "name": "Home Goals",
+                  "price": -165,
+                  "point": -2.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Away Goals",
+                  "price": 265
+                },
+                {
+                  "name": "Home Goals",
+                  "price": -330
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -105,
+                  "point": 25.5
+                },
+                {
+                  "name": "Under",
+                  "price": -115,
+                  "point": 25.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "fd_36441936",
       "sport_key": "icehockey_nhl",
       "sport_title": "NHL",
@@ -245,12 +304,12 @@
               "outcomes": [
                 {
                   "name": "New York Islanders",
-                  "price": -117,
+                  "price": -115,
                   "point": 1.5
                 },
                 {
                   "name": "Colorado Avalanche",
-                  "price": -103,
+                  "price": -105,
                   "point": -1.5
                 }
               ]
@@ -260,11 +319,11 @@
               "outcomes": [
                 {
                   "name": "New York Islanders",
-                  "price": 220
+                  "price": 225
                 },
                 {
                   "name": "Colorado Avalanche",
-                  "price": -270
+                  "price": -275
                 }
               ]
             },
@@ -273,13 +332,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 100,
-                  "point": 6.5
+                  "price": -125,
+                  "point": 6
                 },
                 {
                   "name": "Under",
-                  "price": -120,
-                  "point": 6.5
+                  "price": 105,
+                  "point": 6
                 }
               ]
             }
@@ -461,12 +520,12 @@
               "outcomes": [
                 {
                   "name": "San Jose Sharks",
-                  "price": -130,
+                  "price": -128,
                   "point": 1.5
                 },
                 {
                   "name": "Vegas Golden Knights",
-                  "price": 110,
+                  "price": 107,
                   "point": -1.5
                 }
               ]
@@ -489,12 +548,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -117,
+                  "price": -120,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -103,
+                  "price": 100,
                   "point": 6.5
                 }
               ]
