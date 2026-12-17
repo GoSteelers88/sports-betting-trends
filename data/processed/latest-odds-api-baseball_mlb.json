@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2026-12-13T05:39:58.497Z",
+  "fetchedAt": "2026-12-17T02:52:07.802Z",
   "league": "baseball_mlb",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 1,
+  "eventCount": 2,
   "sampleEvent": {
-    "id": "fd_36432263",
+    "id": "fd_36446082",
     "sport_key": "baseball_mlb",
-    "commence_time": "2026-12-13T03:30:00.000Z",
-    "home_team": "Adelaide Giants",
-    "away_team": "Perth Heat"
+    "commence_time": "2026-12-17T08:00:00.000Z",
+    "home_team": "Sydney Blue Sox",
+    "away_team": "Adelaide Giants"
   },
   "events": [
     {
-      "id": "fd_36432263",
+      "id": "fd_36446082",
       "sport_key": "baseball_mlb",
       "sport_title": "MLB",
-      "commence_time": "2026-12-13T03:30:00.000Z",
-      "home_team": "Adelaide Giants",
-      "away_team": "Perth Heat",
+      "commence_time": "2026-12-17T08:00:00.000Z",
+      "home_team": "Sydney Blue Sox",
+      "away_team": "Adelaide Giants",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -28,12 +28,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Perth Heat",
-                  "price": 3000
+                  "name": "Adelaide Giants",
+                  "price": -650
                 },
                 {
-                  "name": "Adelaide Giants",
-                  "price": -50000
+                  "name": "Sydney Blue Sox",
+                  "price": 420
                 }
               ]
             },
@@ -41,14 +41,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Perth Heat",
-                  "price": -130,
-                  "point": 5.5
+                  "name": "Adelaide Giants",
+                  "price": -108,
+                  "point": -4.5
                 },
                 {
-                  "name": "Adelaide Giants",
-                  "price": -102,
-                  "point": -5.5
+                  "name": "Sydney Blue Sox",
+                  "price": -120,
+                  "point": 4.5
                 }
               ]
             },
@@ -57,13 +57,72 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 106,
-                  "point": 11.5
+                  "price": -110,
+                  "point": 10.5
                 },
                 {
                   "name": "Under",
-                  "price": -136,
-                  "point": 11.5
+                  "price": -110,
+                  "point": 10.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36446101",
+      "sport_key": "baseball_mlb",
+      "sport_title": "MLB",
+      "commence_time": "2026-12-17T11:00:00.000Z",
+      "home_team": "Perth Heat",
+      "away_team": "Brisbane Bandits",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bandits",
+                  "price": 176
+                },
+                {
+                  "name": "Perth Heat",
+                  "price": -230
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Brisbane Bandits",
+                  "price": -113,
+                  "point": 1.5
+                },
+                {
+                  "name": "Perth Heat",
+                  "price": -115,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -125,
+                  "point": 9.5
+                },
+                {
+                  "name": "Under",
+                  "price": 105,
+                  "point": 9.5
                 }
               ]
             }
