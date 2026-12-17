@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:01:29.675Z",
+  "generatedAt": "2026-12-17T10:01:31.364Z",
   "source": "nfl-quant-dryrun",
   "record": {
     "wins": 189,
@@ -95,8 +95,8 @@
   ],
   "props": {
     "record": {
-      "wins": 672,
-      "losses": 402,
+      "wins": 673,
+      "losses": 401,
       "pushes": 7
     },
     "settled": 1081,
@@ -109,7 +109,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Elite target share (8.4/gm) and reliable possession role make 50 yds attainable even vs tough PHI secondary.",
+        "rationale": "Season avg 73.2 recYds on heavy target share (8.4/gm), elite dome environment, consistent top option for Mahomes.",
         "season": 2024,
         "week": 22
       },
@@ -120,7 +120,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Heavy target share (9.3/gm) and chain-moving role give solid floor despite tough PHI corners.",
+        "rationale": "Season avg 74.1 recYds with 9.3 targets/gm, highest-usage KC WR, favorable dome conditions.",
         "season": 2024,
         "week": 22
       },
@@ -131,7 +131,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Strong target share (7.56/gm) and big-play ability give solid edge over threshold despite elite KC secondary.",
+        "rationale": "Season avg 75.1 recYds on 7.6 targets/gm, top PHI receiving weapon in high-scoring environment.",
         "season": 2024,
         "week": 22
       },
@@ -142,7 +142,7 @@
         "threshold": 50,
         "side": "over",
         "result": "win",
-        "rationale": "Consistent target volume (7.0/gm) and season avg (63.9) support over despite tough KC coverage unit.",
+        "rationale": "Season avg 63.9 recYds with steady 7 targets/gm, reliable secondary option in strong PHI passing attack.",
         "season": 2024,
         "week": 22
       },
@@ -153,7 +153,7 @@
         "threshold": 250,
         "side": "under",
         "result": "win",
-        "rationale": "Run-heavy PHI offense (season avg only 193.6 pass yds) relies on Barkley and designed QB runs, limiting pass volume vs KC D.",
+        "rationale": "Season avg only 193.6 passYds; run-heavy PHI offense relies on Barkley and designed QB runs, limiting pass volume.",
         "season": 2024,
         "week": 22
       },
@@ -164,7 +164,7 @@
         "threshold": 1.5,
         "side": "over",
         "result": "win",
-        "rationale": "Career passTDs avg 2.18/g, high-scoring environment in dome, strong red-zone weapons (Kelce, Hopkins).",
+        "rationale": "Season avg 2.18 passTDs, well above threshold; high-powered KC offense in dome environment.",
         "season": 2024,
         "week": 22
       },
@@ -175,7 +175,7 @@
         "threshold": 75,
         "side": "under",
         "result": "win",
-        "rationale": "Career avg 49.3 rushYds, shares backfield work, well below the 75-yard threshold against stout PHI front.",
+        "rationale": "Season avg only 49.3 rushYds, shared backfield touches, unlikely to reach 75-yard threshold.",
         "season": 2024,
         "week": 22
       },
@@ -184,9 +184,9 @@
         "team": "KC",
         "stat": "passYds",
         "threshold": 250,
-        "side": "under",
-        "result": "loss",
-        "rationale": "Elite PHI defense (fewest points allowed in league, PA 358) and strong pass rush likely limits volume despite high season avg (287).",
+        "side": "over",
+        "result": "win",
+        "rationale": "Season avg 287 passYds, elite volume passer in dome setting with no weather factors; Super Bowl opponent defense not elite shutdown unit.",
         "season": 2024,
         "week": 22
       }
