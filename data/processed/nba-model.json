@@ -1,67 +1,31 @@
 {
-  "generatedAt": "2026-12-20T01:28:33.777Z",
+  "generatedAt": "2026-12-20T18:18:15.300Z",
   "source": "nba-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 8,
+  "recordCount": 10,
   "errors": [],
   "data": {
-    "generatedAt": "2026-12-20T01:28:33.777Z",
+    "generatedAt": "2026-12-20T18:18:15.300Z",
     "constants": {
       "netRtgToPoints": 0.45,
       "homeCourtBonus": 1.5,
       "logisticSlope": 0.105
     },
     "teamCount": 30,
-    "gameCount": 8,
+    "gameCount": 10,
     "results": [
       {
-        "eventId": "fd_36446937",
-        "homeTeam": "Charlotte Hornets",
-        "awayTeam": "Portland Trail Blazers",
-        "homeWinProb": 0.5872,
-        "awayWinProb": 0.4128,
-        "expectedMargin": 3.36,
-        "homeNetRtg": 4.625,
-        "awayNetRtg": 0.5,
+        "eventId": "fd_36450358",
+        "homeTeam": "Brooklyn Nets",
+        "awayTeam": "Washington Wizards",
+        "homeWinProb": 0.5202,
+        "awayWinProb": 0.4798,
+        "expectedMargin": 0.77,
+        "homeNetRtg": -8.375,
+        "awayNetRtg": -6.75,
         "calibrated": false,
-        "startTime": "2026-12-19T23:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36446936",
-        "homeTeam": "Atlanta Hawks",
-        "awayTeam": "Orlando Magic",
-        "homeWinProb": 0.4698,
-        "awayWinProb": 0.5302,
-        "expectedMargin": -1.15,
-        "homeNetRtg": 2.2,
-        "awayNetRtg": 8.090909090909092,
-        "calibrated": false,
-        "startTime": "2026-12-20T00:11:00.000Z"
-      },
-      {
-        "eventId": "fd_36446938",
-        "homeTeam": "Dallas Mavericks",
-        "awayTeam": "Chicago Bulls",
-        "homeWinProb": 0.5295,
-        "awayWinProb": 0.4705,
-        "expectedMargin": 1.13,
-        "homeNetRtg": 6,
-        "awayNetRtg": 6.833333333333333,
-        "calibrated": false,
-        "startTime": "2026-12-20T01:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36446939",
-        "homeTeam": "Denver Nuggets",
-        "awayTeam": "Los Angeles Lakers",
-        "homeWinProb": 0.4542,
-        "awayWinProb": 0.5458,
-        "expectedMargin": -1.75,
-        "homeNetRtg": -2,
-        "awayNetRtg": 5.222222222222222,
-        "calibrated": false,
-        "startTime": "2026-12-20T02:10:00.000Z"
+        "startTime": "2026-12-20T20:10:00.000Z"
       },
       {
         "eventId": "fd_36450361",
@@ -110,6 +74,66 @@
         "awayNetRtg": -8.166666666666666,
         "calibrated": false,
         "startTime": "2026-12-20T23:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36450362",
+        "homeTeam": "New Orleans Pelicans",
+        "awayTeam": "San Antonio Spurs",
+        "homeWinProb": 0.3799,
+        "awayWinProb": 0.6201,
+        "expectedMargin": -4.67,
+        "homeNetRtg": -8.8,
+        "awayNetRtg": 4.9,
+        "calibrated": false,
+        "startTime": "2026-12-21T00:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36450365",
+        "homeTeam": "Atlanta Hawks",
+        "awayTeam": "Oklahoma City Thunder",
+        "homeWinProb": 0.5957,
+        "awayWinProb": 0.4043,
+        "expectedMargin": 3.69,
+        "homeNetRtg": 3.1666666666666665,
+        "awayNetRtg": -1.7,
+        "calibrated": false,
+        "startTime": "2026-12-21T00:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36450363",
+        "homeTeam": "Milwaukee Bucks",
+        "awayTeam": "Golden State Warriors",
+        "homeWinProb": 0.6691,
+        "awayWinProb": 0.3309,
+        "expectedMargin": 6.7,
+        "homeNetRtg": -2.888888888888889,
+        "awayNetRtg": -14.454545454545455,
+        "calibrated": false,
+        "startTime": "2026-12-21T01:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36450364",
+        "homeTeam": "Boston Celtics",
+        "awayTeam": "Detroit Pistons",
+        "homeWinProb": 0.6431,
+        "awayWinProb": 0.3569,
+        "expectedMargin": 5.61,
+        "homeNetRtg": 11.625,
+        "awayNetRtg": 2.5,
+        "calibrated": false,
+        "startTime": "2026-12-21T01:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36450360",
+        "homeTeam": "Los Angeles Clippers",
+        "awayTeam": "Indiana Pacers",
+        "homeWinProb": 0.4744,
+        "awayWinProb": 0.5256,
+        "expectedMargin": -0.98,
+        "homeNetRtg": -5.5,
+        "awayNetRtg": 0,
+        "calibrated": false,
+        "startTime": "2026-12-21T03:10:00.000Z"
       }
     ]
   }
