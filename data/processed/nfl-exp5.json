@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:01:42.475Z",
+  "generatedAt": "2026-12-22T10:01:26.394Z",
   "source": "nfl-quant-dryrun",
   "record": {
     "wins": 189,
@@ -95,8 +95,8 @@
   ],
   "props": {
     "record": {
-      "wins": 673,
-      "losses": 401,
+      "wins": 672,
+      "losses": 402,
       "pushes": 7
     },
     "settled": 1081,
@@ -109,7 +109,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Elite target share (8.4 tgt/gm) and 73 recYds avg; Mahomes' top security blanket in big game.",
+        "rationale": "Still averages 73.2 recYds on 8.4 targets, dome conditions favor passing volume for Mahomes-Kelce connection.",
         "season": 2024,
         "week": 22
       },
@@ -120,7 +120,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "9.3 targets/gm season avg, 74 recYds avg; high-volume WR1 role in dome setting.",
+        "rationale": "Leads KC WRs with 9.3 targets and 74 recYds avg, likely heavy target share in a close game script.",
         "season": 2024,
         "week": 22
       },
@@ -131,7 +131,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Season avg 75 recYds on 7.6 targets/gm; proven big-game receiver with deep-ball ability.",
+        "rationale": "Season avg 75 recYds on 7.5 targets, elite WR1 role in high-powered PHI offense.",
         "season": 2024,
         "week": 22
       },
@@ -142,7 +142,7 @@
         "threshold": 50,
         "side": "over",
         "result": "win",
-        "rationale": "Consistent 64 recYds avg on 7 targets/gm as reliable WR2 option for Hurts.",
+        "rationale": "Consistent WR2 usage (7 targets/game, 63.9 avg) in explosive PHI passing attack.",
         "season": 2024,
         "week": 22
       },
@@ -184,9 +184,9 @@
         "team": "KC",
         "stat": "passYds",
         "threshold": 250,
-        "side": "over",
-        "result": "win",
-        "rationale": "Elite volume passer (287 avg) in dome, but facing stout Eagles D (358 PA) - slight edge over on pure season volume.",
+        "side": "under",
+        "result": "loss",
+        "rationale": "Elite Eagles defense (PA 358), dome neutralizes weather edge, tough secondary likely limits volume despite strong season avg.",
         "season": 2024,
         "week": 22
       }
