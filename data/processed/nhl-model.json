@@ -1,50 +1,27 @@
 {
-  "generatedAt": "2026-12-22T03:32:10.918Z",
+  "generatedAt": "2026-12-22T20:25:44.243Z",
   "source": "nhl-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 12,
+  "recordCount": 10,
   "errors": [
     "unmodeled: New York Sirens @ Toronto Sceptres (fd_36439328)",
+    "unmodeled: Away Goals @ Home Goals (bv_35278195)",
     "unmodeled: Calgary Flames @ Dallas Stars (fd_36462283)",
     "unmodeled: Boston Fleet @ Vancouver Goldeneyes (fd_36439330)",
     "unmodeled: Detroit Clutch @ Ottawa Charge (fd_36439331)",
     "unmodeled: Boston Fleet @ Seattle Torrent (fd_36439332)"
   ],
   "data": {
-    "generatedAt": "2026-12-22T03:32:10.918Z",
+    "generatedAt": "2026-12-22T20:25:44.243Z",
     "constants": {
       "goalDiffToMargin": 0.5,
       "homeIceBonus": 0.2,
       "logisticSlope": 0.3
     },
     "teamCount": 31,
-    "gameCount": 17,
+    "gameCount": 16,
     "results": [
-      {
-        "eventId": "fd_36452509",
-        "homeTeam": "Vancouver Canucks",
-        "awayTeam": "Utah Mammoth",
-        "homeWinProb": 0.4615,
-        "awayWinProb": 0.5385,
-        "expectedMargin": -0.51,
-        "homeNetRtg": -2,
-        "awayNetRtg": -0.5714285714285714,
-        "calibrated": false,
-        "startTime": "2026-12-22T02:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36452511",
-        "homeTeam": "Vegas Golden Knights",
-        "awayTeam": "Carolina Hurricanes",
-        "homeWinProb": 0.4551,
-        "awayWinProb": 0.5449,
-        "expectedMargin": -0.6,
-        "homeNetRtg": 0.6,
-        "awayNetRtg": 2.2,
-        "calibrated": false,
-        "startTime": "2026-12-22T03:10:00.000Z"
-      },
       {
         "eventId": "fd_36462277",
         "homeTeam": "New York Rangers",
