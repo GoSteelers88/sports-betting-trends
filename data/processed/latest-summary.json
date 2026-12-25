@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-25T02:47:07.015Z",
+  "generatedAt": "2026-12-25T19:48:16.916Z",
   "ready": true,
-  "recordsIngested": 3085,
-  "recordsCompleted": 3085,
+  "recordsIngested": 3087,
+  "recordsCompleted": 3087,
   "recordsRejected": 0,
   "leagues": [
     {
@@ -434,9 +434,9 @@
         "Conference USA",
         "ASUN Conference"
       ],
-      "avgPoints": 74.57486832204665,
-      "avgRebounds": 35.372364457831324,
-      "avgAssists": 14.487951807228916,
+      "avgPoints": 74.5737396538751,
+      "avgRebounds": 35.37048192771084,
+      "avgAssists": 14.49171686746988,
       "avgYards": null,
       "recentAvgPoints": 71.5,
       "recentAvgYards": null,
@@ -6855,40 +6855,64 @@
     },
     {
       "league": "NFL",
-      "games": 120,
+      "games": 122,
       "conferences": [
+        "NFC East",
+        "AFC South",
         "AFC West",
         "AFC East",
         "NFC North",
-        "AFC South",
-        "NFC East",
         "AFC North",
         "NFC South",
         "NFC West"
       ],
-      "avgPoints": 23.141666666666666,
+      "avgPoints": 23.008196721311474,
       "avgRebounds": null,
       "avgAssists": null,
       "avgYards": null,
-      "recentAvgPoints": 19.7,
+      "recentAvgPoints": 19.3,
       "recentAvgYards": null,
-      "trendScore": 51,
-      "trendSignal": "flat",
+      "trendScore": 26,
+      "trendSignal": "down",
       "confidence": 1,
       "ncaab": null,
       "advanced": {
-        "games": 120,
-        "ppg": 23.14,
-        "oppPpg": 23.14,
-        "ypg": 334.61,
-        "oppYpg": 334.61,
+        "games": 122,
+        "ppg": 23.01,
+        "oppPpg": 23.01,
+        "ypg": 333,
+        "oppYpg": 333,
         "turnoverMargin": 0,
-        "thirdDownPct": 0.4,
+        "thirdDownPct": 0.39,
         "redZonePct": 0.57,
         "avgTop": 30.19,
         "sos": 0.51
       },
       "teamAdvanced": {
+        "PHI": {
+          "games": 5,
+          "ppg": 21.4,
+          "oppPpg": 29.2,
+          "ypg": 369.4,
+          "oppYpg": 276.8,
+          "turnoverMargin": 0.6,
+          "thirdDownPct": 0.44,
+          "redZonePct": 0.59,
+          "avgTop": 35.54,
+          "sos": 0.52
+        },
+        "HOU": {
+          "games": 5,
+          "ppg": 16.4,
+          "oppPpg": 17.4,
+          "ypg": 299.2,
+          "oppYpg": 301.8,
+          "turnoverMargin": 0.4,
+          "thirdDownPct": 0.35,
+          "redZonePct": 0.33,
+          "avgTop": 29.79,
+          "sos": 0.55
+        },
         "KC": {
           "games": 4,
           "ppg": 16.75,
@@ -7105,18 +7129,6 @@
           "avgTop": 29.19,
           "sos": 0.37
         },
-        "HOU": {
-          "games": 4,
-          "ppg": 16.25,
-          "oppPpg": 18.5,
-          "ypg": 319.75,
-          "oppYpg": 313.25,
-          "turnoverMargin": 0.75,
-          "thirdDownPct": 0.4,
-          "redZonePct": 0.31,
-          "avgTop": 30.55,
-          "sos": 0.53
-        },
         "JAX": {
           "games": 4,
           "ppg": 22.25,
@@ -7225,18 +7237,6 @@
           "avgTop": 31.28,
           "sos": 0.6
         },
-        "PHI": {
-          "games": 4,
-          "ppg": 23.5,
-          "oppPpg": 32.25,
-          "ypg": 397.75,
-          "oppYpg": 291.75,
-          "turnoverMargin": 0.5,
-          "thirdDownPct": 0.47,
-          "redZonePct": 0.56,
-          "avgTop": 36.11,
-          "sos": 0.48
-        },
         "SEA": {
           "games": 4,
           "ppg": 29,
@@ -7277,6 +7277,53 @@
     }
   ],
   "latestByLeague": [
+    {
+      "league": "NFL",
+      "conference": "NFC East",
+      "gameDate": "2026-12-25T00:00:00.000Z",
+      "team": "PHI",
+      "opponent": "HOU",
+      "points": 13,
+      "opponentPoints": 17,
+      "rebounds": null,
+      "assists": null,
+      "yards": null,
+      "spread": 6.5,
+      "atsResult": "W",
+      "won": false,
+      "teamRank": null,
+      "opponentRank": null,
+      "bubbleStatus": null,
+      "autoBidStatus": null,
+      "fgm": null,
+      "fga": null,
+      "threepm": null,
+      "threepa": null,
+      "ftm": null,
+      "fta": null,
+      "offRebounds": null,
+      "defRebounds": null,
+      "steals": null,
+      "blocks": null,
+      "turnovers": null,
+      "passingYards": 114,
+      "rushingYards": 142,
+      "opponentYards": 217,
+      "turnoversFor": 1,
+      "turnoversAgainst": 0,
+      "thirdDownConv": 6,
+      "thirdDownAtt": 17,
+      "redZoneConv": 1,
+      "redZoneAtt": 1,
+      "timeOfPossession": 33.25,
+      "homeAway": "home",
+      "hits": null,
+      "errors": null,
+      "source": "espn-public-api",
+      "sourceEventId": "401873140",
+      "gameStatus": "Final",
+      "completionEvidence": "espn-status-completed"
+    },
     {
       "league": "NBA",
       "conference": "Eastern",
@@ -7368,53 +7415,6 @@
       "errors": null,
       "source": "espn-public-api",
       "sourceEventId": "401920577",
-      "gameStatus": "Final",
-      "completionEvidence": "espn-status-completed"
-    },
-    {
-      "league": "NFL",
-      "conference": "AFC West",
-      "gameDate": "2026-12-22T00:00:00.000Z",
-      "team": "KC",
-      "opponent": "NE",
-      "points": 20,
-      "opponentPoints": 23,
-      "rebounds": null,
-      "assists": null,
-      "yards": null,
-      "spread": -11.5,
-      "atsResult": "L",
-      "won": false,
-      "teamRank": null,
-      "opponentRank": null,
-      "bubbleStatus": null,
-      "autoBidStatus": null,
-      "fgm": null,
-      "fga": null,
-      "threepm": null,
-      "threepa": null,
-      "ftm": null,
-      "fta": null,
-      "offRebounds": null,
-      "defRebounds": null,
-      "steals": null,
-      "blocks": null,
-      "turnovers": null,
-      "passingYards": 219,
-      "rushingYards": 117,
-      "opponentYards": 265,
-      "turnoversFor": 0,
-      "turnoversAgainst": 1,
-      "thirdDownConv": 9,
-      "thirdDownAtt": 17,
-      "redZoneConv": 1,
-      "redZoneAtt": 2,
-      "timeOfPossession": 31.25,
-      "homeAway": "home",
-      "hits": null,
-      "errors": null,
-      "source": "espn-public-api",
-      "sourceEventId": "401873139",
       "gameStatus": "Final",
       "completionEvidence": "espn-status-completed"
     },
@@ -7512,11 +7512,71 @@
     "Western",
     "Western Athletic Conference"
   ],
-  "bestBets": [],
+  "bestBets": [
+    {
+      "league": "NBA",
+      "conference": null,
+      "gameDate": "2026-12-25T22:00:00.000Z",
+      "matchup": "Philadelphia 76ers at Los Angeles Lakers",
+      "pickTeam": "Los Angeles Lakers",
+      "opponent": "Philadelphia 76ers",
+      "spread": 1.5,
+      "modelSpread": -4.4,
+      "line": "Los Angeles Lakers +1.5",
+      "score": 68,
+      "confidence": 64,
+      "rationaleSignals": [
+        "Momentum edge +0.80 (last-10 trend proxy)",
+        "ATS edge +0.400",
+        "History sample Los Angeles Lakers: 12 games (mapped Lakers) vs Philadelphia 76ers: 11 games",
+        "Home court (+2.5 pt adjustment)",
+        "Rest: Los Angeles Lakers 2d rest vs Philadelphia 76ers 2d rest",
+        "Market line +1.5, model estimate -4.4 (regression to mean)"
+      ],
+      "momentumEdge": 0.8,
+      "atsEdge": 0.4,
+      "mlbModelProb": null,
+      "mlbEdge": null,
+      "atsRecord": {
+        "wins": 45,
+        "losses": 37,
+        "coverPct": 54.9
+      }
+    },
+    {
+      "league": "NBA",
+      "conference": null,
+      "gameDate": "2026-12-25T19:47:00.000Z",
+      "matchup": "Miami Heat at Boston Celtics",
+      "pickTeam": "Boston Celtics",
+      "opponent": "Miami Heat",
+      "spread": -6.5,
+      "modelSpread": -8.1,
+      "line": "Boston Celtics -6.5",
+      "score": 64,
+      "confidence": 63,
+      "rationaleSignals": [
+        "Momentum edge +0.60 (last-10 trend proxy)",
+        "ATS edge +0.300",
+        "History sample Boston Celtics: 13 games (mapped Celtics) vs Miami Heat: 13 games",
+        "Home court (+2.5 pt adjustment)",
+        "Rest: Boston Celtics 2d rest vs Miami Heat 2d rest"
+      ],
+      "momentumEdge": 0.6,
+      "atsEdge": 0.3,
+      "mlbModelProb": null,
+      "mlbEdge": null,
+      "atsRecord": {
+        "wins": 49,
+        "losses": 33,
+        "coverPct": 59.8
+      }
+    }
+  ],
   "topBestBetsTarget": 5,
-  "topBestBetsDateEt": "2026-12-24",
+  "topBestBetsDateEt": "2026-12-25",
   "topBestBetsFallbackUsed": false,
-  "bestBetsNote": "Only 0 eligible games found on 2026-12-24 (America/New_York). Top 5 is not backfilled from other dates.",
+  "bestBetsNote": "Only 2 eligible games found on 2026-12-25 (America/New_York). Top 5 is not backfilled from other dates.",
   "bestBetModel": {
     "momentumWeight": 24,
     "atsWeight": 42,
@@ -7591,6 +7651,14 @@
         "returnDate": "2027-01-27"
       },
       {
+        "player": "Moussa Diabate",
+        "team": "Charlotte Hornets",
+        "position": "F",
+        "status": "Day-To-Day",
+        "injuryType": "Concussion",
+        "returnDate": "2026-12-26"
+      },
+      {
         "player": "Coby White",
         "team": "Charlotte Hornets",
         "position": "G",
@@ -7607,14 +7675,6 @@
         "returnDate": "2026-12-26"
       },
       {
-        "player": "Moussa Diabate",
-        "team": "Charlotte Hornets",
-        "position": "F",
-        "status": "Out",
-        "injuryType": "Concussion",
-        "returnDate": "2026-12-26"
-      },
-      {
         "player": "Kon Knueppel",
         "team": "Charlotte Hornets",
         "position": "G",
@@ -7623,19 +7683,19 @@
         "returnDate": "2026-12-29"
       },
       {
-        "player": "Patrick Williams",
-        "team": "Chicago Bulls",
-        "position": "F",
-        "status": "Out",
-        "injuryType": "Hamstring",
-        "returnDate": "2026-12-26"
-      },
-      {
         "player": "Noa Essengue",
         "team": "Chicago Bulls",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Hip",
+        "returnDate": "2026-12-26"
+      },
+      {
+        "player": "Patrick Williams",
+        "team": "Chicago Bulls",
+        "position": "F",
+        "status": "Day-To-Day",
+        "injuryType": "Hamstring",
         "returnDate": "2026-12-26"
       },
       {
@@ -7671,27 +7731,27 @@
         "returnDate": "2027-01-06"
       },
       {
-        "player": "Tarik Biberovic",
+        "player": "Tobi Lawal",
         "team": "Dallas Mavericks",
         "position": "F",
-        "status": "Out",
-        "injuryType": "Heel",
+        "status": "Day-To-Day",
+        "injuryType": "Ankle",
         "returnDate": "2026-12-26"
       },
       {
         "player": "Naji Marshall",
         "team": "Dallas Mavericks",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Shoulder",
         "returnDate": "2026-12-26"
       },
       {
-        "player": "Tobi Lawal",
+        "player": "Tarik Biberovic",
         "team": "Dallas Mavericks",
         "position": "F",
         "status": "Out",
-        "injuryType": "Ankle",
+        "injuryType": "Heel",
         "returnDate": "2026-12-26"
       },
       {
@@ -7834,7 +7894,7 @@
         "player": "Braden Smith",
         "team": "Indiana Pacers",
         "position": "G",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Illness",
         "returnDate": "2026-12-26"
       },
@@ -7863,27 +7923,27 @@
         "returnDate": "2027-01-02"
       },
       {
-        "player": "Darius Garland",
+        "player": "Isaiah Jackson",
         "team": "LA Clippers",
-        "position": "G",
+        "position": "F",
         "status": "Day-To-Day",
-        "injuryType": "Ankle",
+        "injuryType": "Illness",
         "returnDate": "2026-12-26"
       },
       {
         "player": "Keaton Wagler",
         "team": "LA Clippers",
         "position": "G",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Groin",
         "returnDate": "2026-12-26"
       },
       {
-        "player": "Isaiah Jackson",
+        "player": "Darius Garland",
         "team": "LA Clippers",
-        "position": "F",
-        "status": "Out",
-        "injuryType": "Illness",
+        "position": "G",
+        "status": "Day-To-Day",
+        "injuryType": "Ankle",
         "returnDate": "2026-12-26"
       },
       {
@@ -7999,6 +8059,14 @@
         "returnDate": "2027-01-12"
       },
       {
+        "player": "Jonathan Kuminga",
+        "team": "Minnesota Timberwolves",
+        "position": "F",
+        "status": "Out",
+        "injuryType": "Foot",
+        "returnDate": "2026-12-27"
+      },
+      {
         "player": "Donte DiVincenzo",
         "team": "Minnesota Timberwolves",
         "position": "G",
@@ -8031,14 +8099,6 @@
         "returnDate": "2026-12-27"
       },
       {
-        "player": "Jonathan Kuminga",
-        "team": "Minnesota Timberwolves",
-        "position": "F",
-        "status": "Day-To-Day",
-        "injuryType": "Foot",
-        "returnDate": "2026-12-25"
-      },
-      {
         "player": "Anthony Edwards",
         "team": "Minnesota Timberwolves",
         "position": "G",
@@ -8050,7 +8110,7 @@
         "player": "Zion Williamson",
         "team": "New Orleans Pelicans",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Personal",
         "returnDate": "2026-12-26"
       },
@@ -8085,14 +8145,6 @@
         "status": "Out",
         "injuryType": "Calf",
         "returnDate": "2026-12-27"
-      },
-      {
-        "player": "Jordan Clarkson",
-        "team": "New York Knicks",
-        "position": "G",
-        "status": "Out",
-        "injuryType": "Foot",
-        "returnDate": "2026-12-25"
       },
       {
         "player": "Mohamed Diawara",
@@ -8154,7 +8206,7 @@
         "player": "Jase Richardson",
         "team": "Orlando Magic",
         "position": "G",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Concussion",
         "returnDate": "2026-12-26"
       },
@@ -8207,6 +8259,14 @@
         "returnDate": "2027-01-01"
       },
       {
+        "player": "Joel Embiid",
+        "team": "Philadelphia 76ers",
+        "position": "C",
+        "status": "Out",
+        "injuryType": "Ankle",
+        "returnDate": "2026-12-29"
+      },
+      {
         "player": "Adem Bona",
         "team": "Philadelphia 76ers",
         "position": "C",
@@ -8221,14 +8281,6 @@
         "status": "Day-To-Day",
         "injuryType": "Back",
         "returnDate": "2026-12-25"
-      },
-      {
-        "player": "Joel Embiid",
-        "team": "Philadelphia 76ers",
-        "position": "C",
-        "status": "Out",
-        "injuryType": "Ankle",
-        "returnDate": "2026-12-29"
       },
       {
         "player": "Ariel Hukporti",
@@ -8274,7 +8326,7 @@
         "player": "Ja Morant",
         "team": "Portland Trail Blazers",
         "position": "G",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Nose",
         "returnDate": "2026-12-26"
       },
@@ -8362,7 +8414,7 @@
         "player": "Jamison Battle",
         "team": "Toronto Raptors",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Ankle",
         "returnDate": "2026-12-26"
       },
@@ -8418,7 +8470,7 @@
         "player": "Anthony Davis",
         "team": "Washington Wizards",
         "position": "F",
-        "status": "Out",
+        "status": "Day-To-Day",
         "injuryType": "Back",
         "returnDate": "2026-12-26"
       },
@@ -8448,6 +8500,22 @@
       }
     ],
     "nfl": [
+      {
+        "player": "Karson Sharar",
+        "team": "Arizona Cardinals",
+        "position": "LB",
+        "status": "Out",
+        "injuryType": "Concussion",
+        "returnDate": "2027-01-03"
+      },
+      {
+        "player": "Kedon Slovis",
+        "team": "Arizona Cardinals",
+        "position": "QB",
+        "status": "Out",
+        "injuryType": "Abdomen",
+        "returnDate": "2027-01-03"
+      },
       {
         "player": "Jeremiyah Love",
         "team": "Arizona Cardinals",
@@ -8518,14 +8586,6 @@
         "position": "S",
         "status": "Questionable",
         "injuryType": "Knee",
-        "returnDate": "2026-12-27"
-      },
-      {
-        "player": "Kedon Slovis",
-        "team": "Arizona Cardinals",
-        "position": "QB",
-        "status": "Questionable",
-        "injuryType": "Abdomen",
         "returnDate": "2026-12-27"
       },
       {
@@ -8809,6 +8869,30 @@
         "returnDate": "2027-01-16"
       },
       {
+        "player": "Salvon Ahmed",
+        "team": "Chicago Bears",
+        "position": "RB",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": "2027-01-03"
+      },
+      {
+        "player": "Case Keenum",
+        "team": "Chicago Bears",
+        "position": "QB",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": "2027-01-03"
+      },
+      {
+        "player": "Jordan van den Berg",
+        "team": "Chicago Bears",
+        "position": "DT",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": ""
+      },
+      {
         "player": "Zavier Scott",
         "team": "Chicago Bears",
         "position": "RB",
@@ -8913,12 +8997,20 @@
         "returnDate": "2026-12-26"
       },
       {
-        "player": "Quinshon Judkins",
+        "player": "Mike Hall Jr.",
         "team": "Cleveland Browns",
-        "position": "RB",
-        "status": "Questionable",
+        "position": "DT",
+        "status": "Out",
         "injuryType": "Concussion",
-        "returnDate": "2026-12-27"
+        "returnDate": "2027-01-03"
+      },
+      {
+        "player": "Tyson Campbell",
+        "team": "Cleveland Browns",
+        "position": "CB",
+        "status": "Out",
+        "injuryType": "Knee",
+        "returnDate": "2027-01-03"
       },
       {
         "player": "Malachi Corley",
@@ -8977,33 +9069,9 @@
         "returnDate": "2026-12-27"
       },
       {
-        "player": "KC Concepcion",
-        "team": "Cleveland Browns",
-        "position": "WR",
-        "status": "Questionable",
-        "injuryType": "Knee",
-        "returnDate": "2026-12-27"
-      },
-      {
-        "player": "Mike Hall Jr.",
-        "team": "Cleveland Browns",
-        "position": "DT",
-        "status": "Questionable",
-        "injuryType": "Concussion",
-        "returnDate": "2026-12-27"
-      },
-      {
         "player": "Tytus Howard",
         "team": "Cleveland Browns",
         "position": "OT",
-        "status": "Questionable",
-        "injuryType": "Knee",
-        "returnDate": "2026-12-27"
-      },
-      {
-        "player": "Tyson Campbell",
-        "team": "Cleveland Browns",
-        "position": "CB",
         "status": "Questionable",
         "injuryType": "Knee",
         "returnDate": "2026-12-27"
@@ -9113,6 +9181,14 @@
         "returnDate": "2026-12-25"
       },
       {
+        "player": "Devin Cochran",
+        "team": "Detroit Lions",
+        "position": "OT",
+        "status": "Questionable",
+        "injuryType": "Knee - Meniscus",
+        "returnDate": "2026-12-28"
+      },
+      {
         "player": "Isiah Pacheco",
         "team": "Detroit Lions",
         "position": "RB",
@@ -9153,14 +9229,6 @@
         "returnDate": "2027-01-16"
       },
       {
-        "player": "Devin Cochran",
-        "team": "Detroit Lions",
-        "position": "OT",
-        "status": "Out",
-        "injuryType": "Knee - Meniscus",
-        "returnDate": "2027-02-15"
-      },
-      {
         "player": "Christian Izien",
         "team": "Detroit Lions",
         "position": "S",
@@ -9174,7 +9242,7 @@
         "position": "OT",
         "status": "Out",
         "injuryType": "Knee",
-        "returnDate": "2027-01-03"
+        "returnDate": "2026-12-28"
       },
       {
         "player": "Thomas Harper",
@@ -9201,12 +9269,36 @@
         "returnDate": "2027-01-10"
       },
       {
-        "player": "Warren Brinson",
+        "player": "Kaleb Johnson",
         "team": "Green Bay Packers",
-        "position": "DT",
-        "status": "Questionable",
-        "injuryType": "Groin",
-        "returnDate": "2026-12-25"
+        "position": "RB",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": "2027-01-04"
+      },
+      {
+        "player": "Travis Glover",
+        "team": "Green Bay Packers",
+        "position": "OT",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": ""
+      },
+      {
+        "player": "Donovan Jennings",
+        "team": "Green Bay Packers",
+        "position": "G",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": ""
+      },
+      {
+        "player": "Jager Burton",
+        "team": "Green Bay Packers",
+        "position": "C",
+        "status": "Out",
+        "injuryType": "Coach's Decision",
+        "returnDate": ""
       },
       {
         "player": "Collin Oliver",
@@ -9705,6 +9797,22 @@
         "returnDate": "2027-01-16"
       },
       {
+        "player": "Drake Maye",
+        "team": "New England Patriots",
+        "position": "QB",
+        "status": "Out",
+        "injuryType": "Lower Leg",
+        "returnDate": "2027-01-10"
+      },
+      {
+        "player": "Tommy DeVito",
+        "team": "New England Patriots",
+        "position": "QB",
+        "status": "Questionable",
+        "injuryType": "Chest",
+        "returnDate": "2026-12-27"
+      },
+      {
         "player": "Rhamondre Stevenson",
         "team": "New England Patriots",
         "position": "RB",
@@ -9718,14 +9826,6 @@
         "position": "RB",
         "status": "Injured Reserve",
         "injuryType": "Illness",
-        "returnDate": "2026-12-27"
-      },
-      {
-        "player": "Tommy DeVito",
-        "team": "New England Patriots",
-        "position": "QB",
-        "status": "Questionable",
-        "injuryType": "Chest",
         "returnDate": "2026-12-27"
       },
       {
@@ -9743,14 +9843,6 @@
         "status": "Doubtful",
         "injuryType": "Wrist",
         "returnDate": "2026-12-27"
-      },
-      {
-        "player": "Drake Maye",
-        "team": "New England Patriots",
-        "position": "QB",
-        "status": "Out",
-        "injuryType": "Lower Leg",
-        "returnDate": "2027-01-10"
       },
       {
         "player": "Caleb Lomu",
@@ -9951,30 +10043,6 @@
         "status": "Out",
         "injuryType": "Coach's Decision",
         "returnDate": "2027-01-03"
-      },
-      {
-        "player": "Byron Young",
-        "team": "Philadelphia Eagles",
-        "position": "DT",
-        "status": "Injured Reserve",
-        "injuryType": "Pectoral",
-        "returnDate": "2027-02-15"
-      },
-      {
-        "player": "Joe Milton III",
-        "team": "Philadelphia Eagles",
-        "position": "QB",
-        "status": "Injured Reserve",
-        "injuryType": "Ankle",
-        "returnDate": "2027-02-15"
-      },
-      {
-        "player": "Saquon Barkley",
-        "team": "Philadelphia Eagles",
-        "position": "RB",
-        "status": "Injured Reserve",
-        "injuryType": "Neck",
-        "returnDate": "2027-02-15"
       },
       {
         "player": "Pat Freiermuth",
