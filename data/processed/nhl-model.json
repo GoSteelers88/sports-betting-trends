@@ -1,19 +1,25 @@
 {
-  "generatedAt": "2026-12-25T19:48:51.700Z",
+  "generatedAt": "2026-12-26T02:40:13.970Z",
   "source": "nhl-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
   "recordCount": 11,
-  "errors": [],
+  "errors": [
+    "unmodeled: Ottawa Charge @ Montreal Victoire (fd_36472155)",
+    "unmodeled: Boston Fleet @ Vegas Vanguards (fd_36472157)",
+    "unmodeled: Toronto Sceptres @ Hamilton Havoc (fd_36472156)",
+    "unmodeled: New York Sirens @ San Jose Sea Lions (fd_36472158)",
+    "unmodeled: Minnesota Frost @ Seattle Torrent (fd_36472159)"
+  ],
   "data": {
-    "generatedAt": "2026-12-25T19:48:51.700Z",
+    "generatedAt": "2026-12-26T02:40:13.970Z",
     "constants": {
       "goalDiffToMargin": 0.5,
       "homeIceBonus": 0.2,
       "logisticSlope": 0.3
     },
     "teamCount": 31,
-    "gameCount": 11,
+    "gameCount": 16,
     "results": [
       {
         "eventId": "fd_36467393",
@@ -55,11 +61,11 @@
         "eventId": "fd_36467398",
         "homeTeam": "Montreal Canadiens",
         "awayTeam": "Toronto Maple Leafs",
-        "homeWinProb": 0.5278,
-        "awayWinProb": 0.4722,
-        "expectedMargin": 0.37,
+        "homeWinProb": 0.5193,
+        "awayWinProb": 0.4807,
+        "expectedMargin": 0.26,
         "homeNetRtg": -0.38461538461538464,
-        "awayNetRtg": -0.7272727272727273,
+        "awayNetRtg": -0.5,
         "calibrated": false,
         "startTime": "2026-12-27T00:09:00.000Z"
       },
@@ -79,11 +85,11 @@
         "eventId": "fd_36467395",
         "homeTeam": "Nashville Predators",
         "awayTeam": "Detroit Red Wings",
-        "homeWinProb": 0.5492,
-        "awayWinProb": 0.4508,
-        "expectedMargin": 0.66,
+        "homeWinProb": 0.5554,
+        "awayWinProb": 0.4446,
+        "expectedMargin": 0.74,
         "homeNetRtg": 0.08333333333333333,
-        "awayNetRtg": -0.8333333333333334,
+        "awayNetRtg": -1,
         "calibrated": false,
         "startTime": "2026-12-27T00:11:00.000Z"
       },
@@ -139,10 +145,10 @@
         "eventId": "fd_36467401",
         "homeTeam": "Calgary Flames",
         "awayTeam": "Vancouver Canucks",
-        "homeWinProb": 0.5337,
-        "awayWinProb": 0.4663,
-        "expectedMargin": 0.45,
-        "homeNetRtg": -1,
+        "homeWinProb": 0.5171,
+        "awayWinProb": 0.4829,
+        "expectedMargin": 0.23,
+        "homeNetRtg": -1.4444444444444444,
         "awayNetRtg": -1.5,
         "calibrated": false,
         "startTime": "2026-12-27T03:09:00.000Z"
