@@ -1,135 +1,17 @@
 {
-  "fetchedAt": "2026-12-27T18:55:34.162Z",
+  "fetchedAt": "2026-12-27T23:09:52.638Z",
   "league": "icehockey_nhl",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 35,
+  "eventCount": 33,
   "sampleEvent": {
-    "id": "fd_36467577",
+    "id": "fd_36467580",
     "sport_key": "icehockey_nhl",
-    "commence_time": "2026-12-27T20:10:00.000Z",
-    "home_team": "Chicago Blackhawks",
-    "away_team": "Philadelphia Flyers"
+    "commence_time": "2026-12-27T22:10:00.000Z",
+    "home_team": "St. Louis Blues",
+    "away_team": "New York Rangers"
   },
   "events": [
-    {
-      "id": "fd_36467577",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T20:10:00.000Z",
-      "home_team": "Chicago Blackhawks",
-      "away_team": "Philadelphia Flyers",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Philadelphia Flyers",
-                  "price": -152
-                },
-                {
-                  "name": "Chicago Blackhawks",
-                  "price": 126
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Philadelphia Flyers",
-                  "price": 172,
-                  "point": -1.5
-                },
-                {
-                  "name": "Chicago Blackhawks",
-                  "price": -215,
-                  "point": 1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -128,
-                  "point": 5.5
-                },
-                {
-                  "name": "Under",
-                  "price": 104,
-                  "point": 5.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36472158",
-      "sport_key": "icehockey_nhl",
-      "sport_title": "NHL",
-      "commence_time": "2026-12-27T21:00:39.000Z",
-      "home_team": "San Jose Sea Lions",
-      "away_team": "New York Sirens",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "New York Sirens",
-                  "price": -115
-                },
-                {
-                  "name": "San Jose Sea Lions",
-                  "price": -104
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "New York Sirens",
-                  "price": 235,
-                  "point": -1.5
-                },
-                {
-                  "name": "San Jose Sea Lions",
-                  "price": -300,
-                  "point": 1.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": -124,
-                  "point": 4.5
-                },
-                {
-                  "name": "Under",
-                  "price": 102,
-                  "point": 4.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "fd_36467580",
       "sport_key": "icehockey_nhl",
@@ -147,11 +29,11 @@
               "outcomes": [
                 {
                   "name": "New York Rangers",
-                  "price": 112
+                  "price": -500
                 },
                 {
                   "name": "St. Louis Blues",
-                  "price": -134
+                  "price": 340
                 }
               ]
             },
@@ -160,13 +42,13 @@
               "outcomes": [
                 {
                   "name": "New York Rangers",
-                  "price": -220,
-                  "point": 1.5
+                  "price": -156,
+                  "point": -1.5
                 },
                 {
                   "name": "St. Louis Blues",
-                  "price": 176,
-                  "point": -1.5
+                  "price": 120,
+                  "point": 1.5
                 }
               ]
             },
@@ -175,13 +57,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -106,
-                  "point": 6.5
+                  "price": -144,
+                  "point": 7.5
                 },
                 {
                   "name": "Under",
-                  "price": -114,
-                  "point": 6.5
+                  "price": 110,
+                  "point": 7.5
                 }
               ]
             }
@@ -206,7 +88,7 @@
               "outcomes": [
                 {
                   "name": "Edmonton Oilers",
-                  "price": -176
+                  "price": -188
                 },
                 {
                   "name": "Columbus Blue Jackets",
@@ -224,7 +106,7 @@
                 },
                 {
                   "name": "Columbus Blue Jackets",
-                  "price": -180,
+                  "price": -192,
                   "point": 1.5
                 }
               ]
@@ -234,13 +116,62 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -138,
+                  "price": -130,
                   "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": 112,
+                  "price": 100,
                   "point": 5.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Edmonton Oilers",
+                  "price": 142,
+                  "point": -1.5
+                },
+                {
+                  "name": "Columbus Blue Jackets",
+                  "price": -168,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Edmonton Oilers",
+                  "price": -180
+                },
+                {
+                  "name": "Columbus Blue Jackets",
+                  "price": 155
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -117,
+                  "point": 6
+                },
+                {
+                  "name": "Under",
+                  "price": -103,
+                  "point": 6
                 }
               ]
             }
@@ -324,11 +255,11 @@
               "outcomes": [
                 {
                   "name": "Boston Bruins",
-                  "price": 164
+                  "price": 168
                 },
                 {
                   "name": "New Jersey Devils",
-                  "price": -200
+                  "price": -205
                 }
               ]
             },
@@ -352,12 +283,61 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -130,
+                  "price": -124,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": 106,
+                  "price": 102,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Boston Bruins",
+                  "price": -145,
+                  "point": 1.5
+                },
+                {
+                  "name": "New Jersey Devils",
+                  "price": 125,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Boston Bruins",
+                  "price": 168
+                },
+                {
+                  "name": "New Jersey Devils",
+                  "price": -198
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -128,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": 107,
                   "point": 6.5
                 }
               ]
@@ -383,11 +363,11 @@
               "outcomes": [
                 {
                   "name": "Ottawa Senators",
-                  "price": -192
+                  "price": -200
                 },
                 {
                   "name": "New York Islanders",
-                  "price": 158
+                  "price": 164
                 }
               ]
             },
@@ -396,12 +376,12 @@
               "outcomes": [
                 {
                   "name": "Ottawa Senators",
-                  "price": 138,
+                  "price": 128,
                   "point": -1.5
                 },
                 {
                   "name": "New York Islanders",
-                  "price": -170,
+                  "price": -158,
                   "point": 1.5
                 }
               ]
@@ -411,12 +391,61 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -120,
+                  "price": -112,
                   "point": 5.5
                 },
                 {
                   "name": "Under",
-                  "price": -102,
+                  "price": -108,
+                  "point": 5.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Ottawa Senators",
+                  "price": 135,
+                  "point": -1.5
+                },
+                {
+                  "name": "New York Islanders",
+                  "price": -160,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Ottawa Senators",
+                  "price": -205
+                },
+                {
+                  "name": "New York Islanders",
+                  "price": 173
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -115,
+                  "point": 5.5
+                },
+                {
+                  "name": "Under",
+                  "price": -105,
                   "point": 5.5
                 }
               ]
@@ -481,6 +510,55 @@
               ]
             }
           ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Dallas Stars",
+                  "price": 220,
+                  "point": -1.5
+                },
+                {
+                  "name": "Montreal Canadiens",
+                  "price": -270,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Stars",
+                  "price": -120
+                },
+                {
+                  "name": "Montreal Canadiens",
+                  "price": 100
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 107,
+                  "point": 5.5
+                },
+                {
+                  "name": "Under",
+                  "price": -128,
+                  "point": 5.5
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -540,6 +618,55 @@
               ]
             }
           ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Colorado Avalanche",
+                  "price": 140,
+                  "point": -1.5
+                },
+                {
+                  "name": "Anaheim Ducks",
+                  "price": -165,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Colorado Avalanche",
+                  "price": -172
+                },
+                {
+                  "name": "Anaheim Ducks",
+                  "price": 147
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -135,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": 115,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -560,11 +687,11 @@
               "outcomes": [
                 {
                   "name": "Vegas Golden Knights",
-                  "price": 120
+                  "price": 122
                 },
                 {
                   "name": "Minnesota Wild",
-                  "price": -144
+                  "price": -146
                 }
               ]
             },
@@ -573,12 +700,12 @@
               "outcomes": [
                 {
                   "name": "Vegas Golden Knights",
-                  "price": -205,
+                  "price": -210,
                   "point": 1.5
                 },
                 {
                   "name": "Minnesota Wild",
-                  "price": 164,
+                  "price": 168,
                   "point": -1.5
                 }
               ]
@@ -594,6 +721,55 @@
                 {
                   "name": "Under",
                   "price": -114,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Vegas Golden Knights",
+                  "price": -215,
+                  "point": 1.5
+                },
+                {
+                  "name": "Minnesota Wild",
+                  "price": 178,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Vegas Golden Knights",
+                  "price": 122
+                },
+                {
+                  "name": "Minnesota Wild",
+                  "price": -142
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -103,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -117,
                   "point": 6.5
                 }
               ]
@@ -619,11 +795,11 @@
               "outcomes": [
                 {
                   "name": "Nashville Predators",
-                  "price": 146
+                  "price": 140
                 },
                 {
                   "name": "Florida Panthers",
-                  "price": -176
+                  "price": -170
                 }
               ]
             },
@@ -632,12 +808,12 @@
               "outcomes": [
                 {
                   "name": "Nashville Predators",
-                  "price": -170,
+                  "price": -184,
                   "point": 1.5
                 },
                 {
                   "name": "Florida Panthers",
-                  "price": 138,
+                  "price": 148,
                   "point": -1.5
                 }
               ]
@@ -654,6 +830,55 @@
                   "name": "Under",
                   "price": -138,
                   "point": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Nashville Predators",
+                  "price": -172,
+                  "point": 1.5
+                },
+                {
+                  "name": "Florida Panthers",
+                  "price": 147,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Nashville Predators",
+                  "price": 147
+                },
+                {
+                  "name": "Florida Panthers",
+                  "price": -172
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -125,
+                  "point": 6
+                },
+                {
+                  "name": "Under",
+                  "price": 105,
+                  "point": 6
                 }
               ]
             }
@@ -678,11 +903,11 @@
               "outcomes": [
                 {
                   "name": "San Jose Sharks",
-                  "price": 120
+                  "price": 118
                 },
                 {
                   "name": "Winnipeg Jets",
-                  "price": -144
+                  "price": -142
                 }
               ]
             },
@@ -691,12 +916,12 @@
               "outcomes": [
                 {
                   "name": "San Jose Sharks",
-                  "price": -205,
+                  "price": -215,
                   "point": 1.5
                 },
                 {
                   "name": "Winnipeg Jets",
-                  "price": 164,
+                  "price": 172,
                   "point": -1.5
                 }
               ]
@@ -712,6 +937,55 @@
                 {
                   "name": "Under",
                   "price": -114,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "San Jose Sharks",
+                  "price": -200,
+                  "point": 1.5
+                },
+                {
+                  "name": "Winnipeg Jets",
+                  "price": 170,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "San Jose Sharks",
+                  "price": 125
+                },
+                {
+                  "name": "Winnipeg Jets",
+                  "price": -145
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
                   "point": 6.5
                 }
               ]
@@ -737,11 +1011,11 @@
               "outcomes": [
                 {
                   "name": "Edmonton Oilers",
-                  "price": 132
+                  "price": 134
                 },
                 {
                   "name": "Washington Capitals",
-                  "price": -160
+                  "price": -162
                 }
               ]
             },
@@ -750,7 +1024,7 @@
               "outcomes": [
                 {
                   "name": "Edmonton Oilers",
-                  "price": -192,
+                  "price": -188,
                   "point": 1.5
                 },
                 {
@@ -776,6 +1050,55 @@
               ]
             }
           ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Edmonton Oilers",
+                  "price": -190,
+                  "point": 1.5
+                },
+                {
+                  "name": "Washington Capitals",
+                  "price": 163,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Edmonton Oilers",
+                  "price": 133
+                },
+                {
+                  "name": "Washington Capitals",
+                  "price": -155
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 110,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -130,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -796,11 +1119,11 @@
               "outcomes": [
                 {
                   "name": "Detroit Red Wings",
-                  "price": 115
+                  "price": 114
                 },
                 {
                   "name": "Buffalo Sabres",
-                  "price": -138
+                  "price": -137
                 }
               ]
             },
@@ -835,6 +1158,55 @@
               ]
             }
           ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Detroit Red Wings",
+                  "price": -220,
+                  "point": 1.5
+                },
+                {
+                  "name": "Buffalo Sabres",
+                  "price": 180,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Detroit Red Wings",
+                  "price": 117
+                },
+                {
+                  "name": "Buffalo Sabres",
+                  "price": -137
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 100,
+                  "point": 6.5
+                },
+                {
+                  "name": "Under",
+                  "price": -120,
+                  "point": 6.5
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -855,11 +1227,11 @@
               "outcomes": [
                 {
                   "name": "Tampa Bay Lightning",
-                  "price": 158
+                  "price": 162
                 },
                 {
                   "name": "Carolina Hurricanes",
-                  "price": -192
+                  "price": -196
                 }
               ]
             },
@@ -868,12 +1240,12 @@
               "outcomes": [
                 {
                   "name": "Tampa Bay Lightning",
-                  "price": -164,
+                  "price": -158,
                   "point": 1.5
                 },
                 {
                   "name": "Carolina Hurricanes",
-                  "price": 134,
+                  "price": 128,
                   "point": -1.5
                 }
               ]
@@ -883,13 +1255,62 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 108,
+                  "price": 112,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -132,
+                  "price": -138,
                   "point": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Tampa Bay Lightning",
+                  "price": -160,
+                  "point": 1.5
+                },
+                {
+                  "name": "Carolina Hurricanes",
+                  "price": 135,
+                  "point": -1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Tampa Bay Lightning",
+                  "price": 165
+                },
+                {
+                  "name": "Carolina Hurricanes",
+                  "price": -195
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -117,
+                  "point": 6
+                },
+                {
+                  "name": "Under",
+                  "price": -103,
+                  "point": 6
                 }
               ]
             }
@@ -1001,13 +1422,62 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -104,
+                  "price": -102,
                   "point": 6.5
                 },
                 {
                   "name": "Under",
-                  "price": -118,
+                  "price": -120,
                   "point": 6.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Kings",
+                  "price": 107,
+                  "point": -1.5
+                },
+                {
+                  "name": "Vancouver Canucks",
+                  "price": -128,
+                  "point": 1.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Kings",
+                  "price": -245
+                },
+                {
+                  "name": "Vancouver Canucks",
+                  "price": 205
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -120,
+                  "point": 6
+                },
+                {
+                  "name": "Under",
+                  "price": 100,
+                  "point": 6
                 }
               ]
             }
