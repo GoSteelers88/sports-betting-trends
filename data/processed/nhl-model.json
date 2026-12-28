@@ -1,12 +1,10 @@
 {
-  "generatedAt": "2026-12-27T18:52:47.718Z",
+  "generatedAt": "2026-12-28T02:24:06.490Z",
   "source": "nhl-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 13,
+  "recordCount": 10,
   "errors": [
-    "unmodeled: New York Sirens @ San Jose Sea Lions (fd_36472158)",
-    "unmodeled: Minnesota Frost @ Seattle Torrent (fd_36472159)",
     "unmodeled: Dallas Stars @ Montreal Canadiens (fd_36467581)",
     "unmodeled: Toronto Sceptres @ Detroit Clutch (fd_36475981)",
     "unmodeled: Michigan Tech Huskies @ Western Michigan Broncos (fd_36465226)",
@@ -29,51 +27,15 @@
     "unmodeled: Northeastern Huskies @ Liu Sharks (fd_36465214)"
   ],
   "data": {
-    "generatedAt": "2026-12-27T18:52:47.718Z",
+    "generatedAt": "2026-12-28T02:24:06.490Z",
     "constants": {
       "goalDiffToMargin": 0.5,
       "homeIceBonus": 0.2,
       "logisticSlope": 0.3
     },
     "teamCount": 31,
-    "gameCount": 35,
+    "gameCount": 30,
     "results": [
-      {
-        "eventId": "fd_36467577",
-        "homeTeam": "Chicago Blackhawks",
-        "awayTeam": "Philadelphia Flyers",
-        "homeWinProb": 0.4882,
-        "awayWinProb": 0.5118,
-        "expectedMargin": -0.16,
-        "homeNetRtg": -1.1,
-        "awayNetRtg": -0.38461538461538464,
-        "calibrated": false,
-        "startTime": "2026-12-27T20:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36467580",
-        "homeTeam": "St. Louis Blues",
-        "awayTeam": "New York Rangers",
-        "homeWinProb": 0.5502,
-        "awayWinProb": 0.4498,
-        "expectedMargin": 0.67,
-        "homeNetRtg": 0.3076923076923077,
-        "awayNetRtg": -0.6363636363636364,
-        "calibrated": false,
-        "startTime": "2026-12-27T22:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36467579",
-        "homeTeam": "Columbus Blue Jackets",
-        "awayTeam": "Edmonton Oilers",
-        "homeWinProb": 0.4582,
-        "awayWinProb": 0.5418,
-        "expectedMargin": -0.56,
-        "homeNetRtg": -0.5833333333333334,
-        "awayNetRtg": 0.9333333333333333,
-        "calibrated": false,
-        "startTime": "2026-12-27T23:10:00.000Z"
-      },
       {
         "eventId": "fd_36467582",
         "homeTeam": "New Jersey Devils",
@@ -150,11 +112,11 @@
         "eventId": "fd_36467588",
         "homeTeam": "Washington Capitals",
         "awayTeam": "Edmonton Oilers",
-        "homeWinProb": 0.4664,
-        "awayWinProb": 0.5336,
-        "expectedMargin": -0.45,
-        "homeNetRtg": -0.36363636363636365,
-        "awayNetRtg": 0.9333333333333333,
+        "homeWinProb": 0.4537,
+        "awayWinProb": 0.5463,
+        "expectedMargin": -0.62,
+        "homeNetRtg": -0.7,
+        "awayNetRtg": 0.9375,
         "calibrated": false,
         "startTime": "2026-12-29T00:00:00.000Z"
       },
