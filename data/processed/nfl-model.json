@@ -1,36 +1,306 @@
 {
-  "generatedAt": "2026-12-29T04:28:28.324Z",
+  "generatedAt": "2026-12-29T21:13:17.549Z",
   "source": "nfl-live-board",
   "status": "ok",
-  "freshnessMins": 9437,
-  "recordCount": 1,
+  "freshnessMins": 363,
+  "recordCount": 16,
   "errors": [],
-  "boardFile": "board-2026-wk16.json",
-  "boardPublishedAt": "2026-12-22T15:11:28.579Z",
+  "boardFile": "board-2026-wk17.json",
+  "boardPublishedAt": "2026-12-29T15:09:58.508Z",
   "season": 2026,
-  "week": 16,
+  "week": 17,
   "data": {
-    "generatedAt": "2026-12-29T04:28:28.324Z",
-    "gameCount": 1,
+    "generatedAt": "2026-12-29T21:13:17.549Z",
+    "gameCount": 16,
     "results": [
       {
-        "eventId": "ca92c191ebf7361ea56f9bbc09a5f51b",
-        "homeTeam": "Detroit Lions",
-        "awayTeam": "New York Giants",
-        "homeWinProb": 0.713,
-        "awayWinProb": 0.287,
+        "eventId": "be268ce293cf4fad1c0c867a3ca4c257",
+        "homeTeam": "Cincinnati Bengals",
+        "awayTeam": "Baltimore Ravens",
+        "homeWinProb": 0.9337,
+        "awayWinProb": 0.0663,
         "expectedMargin": null,
         "calibrated": true,
-        "startTime": "2026-12-29T01:15:00Z",
+        "startTime": "2027-01-01T01:15:00Z",
+        "verdict": "PLAY",
+        "notes": [
+          "doctrine: PLAY CIN ML — calibrated 93.4%, edge vs entry 12.5%",
+          "divisional (profit engine, floor 3%)",
+          "2026 gate: calibrated edge 12.5% (raw-conf edge was 3.1%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "c96a3e9e40569b4ed5a546dff131c61d",
+        "homeTeam": "Jacksonville Jaguars",
+        "awayTeam": "Washington Commanders",
+        "homeWinProb": 0.7363,
+        "awayWinProb": 0.2637,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-02T21:30:00Z",
         "verdict": "PASS",
         "notes": [
-          "doctrine: PASS DET ML — edge -13.3% < floor 5.0%",
+          "doctrine: PASS JAX ML — edge 4.3% < floor 5.0%",
           "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
-          "model read for reference only: calibrated 72.5%",
+          "model read for reference only: calibrated 88.8%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 15.1% (raw-conf edge was 4.3%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "67d842cb73300ef923959105698b63bb",
+        "homeTeam": "Los Angeles Chargers",
+        "awayTeam": "Kansas City Chiefs",
+        "homeWinProb": 0.0954,
+        "awayWinProb": 0.9046,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T01:00:00Z",
+        "verdict": "PLAY",
+        "notes": [
+          "doctrine: PLAY KC ML — calibrated 90.5%, edge vs entry 14.6%",
+          "divisional (profit engine, floor 3%)",
+          "dome environment (directional +)",
+          "2026 gate: calibrated edge 14.6% (raw-conf edge was 4.2%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "e5dd9cc3fd5452d55c250949e946743d",
+        "homeTeam": "Atlanta Falcons",
+        "awayTeam": "New Orleans Saints",
+        "homeWinProb": 0.4074,
+        "awayWinProb": 0.5926,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS NO ML — edge -1.5% < floor 3.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 72.6%",
+          "haircut −4pp (60–70% band): 62.0% → 58.0%",
+          "divisional (profit engine, floor 3%)",
+          "2026 gate: calibrated edge 13.1% (raw-conf edge was -1.5%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "b009f04b4f61b264a5163157c3439dc1",
+        "homeTeam": "Carolina Panthers",
+        "awayTeam": "Seattle Seahawks",
+        "homeWinProb": 0.3836,
+        "awayWinProb": 0.6164,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS SEA ML — edge -0.4% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 76.0%",
+          "haircut −4pp (60–70% band): 65.0% → 61.0%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 14.6% (raw-conf edge was -0.4%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "f2e03f9b857485bb13211ee0f5eb5935",
+        "homeTeam": "Cleveland Browns",
+        "awayTeam": "Indianapolis Colts",
+        "homeWinProb": 0.6769,
+        "awayWinProb": 0.3231,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS CLE ML — edge -5.8% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 77.1%",
+          "haircut −4pp (60–70% band): 66.0% → 62.0%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 9.4% (raw-conf edge was -5.8%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "c8945d476449633912cf51a346ac98ca",
+        "homeTeam": "Dallas Cowboys",
+        "awayTeam": "New York Giants",
+        "homeWinProb": 0.5968,
+        "awayWinProb": 0.4032,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS DAL ML — edge -3.0% < floor 3.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 67.8%",
+          "divisional (profit engine, floor 3%)",
+          "2026 gate: calibrated edge 6.7% (raw-conf edge was -3.0%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "d9a186d988a3ede2a33e504f4890fe52",
+        "homeTeam": "Miami Dolphins",
+        "awayTeam": "Buffalo Bills",
+        "homeWinProb": 0.0776,
+        "awayWinProb": 0.9224,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS BUF ML — edge -3.1% < floor 3.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 96.9%",
+          "divisional (profit engine, floor 3%)",
+          "2026 gate: calibrated edge 3.8% (raw-conf edge was -3.1%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "bfe51fa0034c9d22a69ffd80e2d717f5",
+        "homeTeam": "New York Jets",
+        "awayTeam": "Minnesota Vikings",
+        "homeWinProb": 0.3399,
+        "awayWinProb": 0.6601,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS MIN ML — edge -7.0% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 73.8%",
+          "haircut −4pp (60–70% band): 63.0% → 59.0%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 7.7% (raw-conf edge was -7.0%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+        "homeTeam": "Tampa Bay Buccaneers",
+        "awayTeam": "Los Angeles Rams",
+        "homeWinProb": 0.3634,
+        "awayWinProb": 0.6366,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS LA ML — edge -7.7% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 70.2%",
+          "haircut −4pp (60–70% band): 60.0% → 56.0%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 6.5% (raw-conf edge was -7.7%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "d0ffa5ed13cbd7610f9176041464404a",
+        "homeTeam": "Tennessee Titans",
+        "awayTeam": "Pittsburgh Steelers",
+        "homeWinProb": 0.4665,
+        "awayWinProb": 0.5335,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T18:00:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS PIT ML — edge 2.2% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 65.2%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 11.5% (raw-conf edge was 2.2%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "08abdb683fcb6d77f66baed136f47283",
+        "homeTeam": "Arizona Cardinals",
+        "awayTeam": "Las Vegas Raiders",
+        "homeWinProb": 0.3093,
+        "awayWinProb": 0.6907,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T21:05:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS LV ML — edge -1.5% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 81.4%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 9.9% (raw-conf edge was -1.5%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "e7820b1226edbb1ef1fddce6b20f963d",
+        "homeTeam": "San Francisco 49ers",
+        "awayTeam": "Philadelphia Eagles",
+        "homeWinProb": 0.9047,
+        "awayWinProb": 0.0953,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T21:05:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS SF ML — edge -29.1% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 79.3%",
+          "haircut −4pp (60–70% band): 68.0% → 64.0%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge -13.8% (raw-conf edge was -29.1%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "12089441cea51add4694cdde98b4a5b7",
+        "homeTeam": "Chicago Bears",
+        "awayTeam": "Detroit Lions",
+        "homeWinProb": 0.6457,
+        "awayWinProb": 0.3543,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-03T21:25:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS CHI ML — edge -8.5% < floor 3.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 65.2%",
+          "divisional (profit engine, floor 3%)",
+          "2026 gate: calibrated edge 0.8% (raw-conf edge was -8.5%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "f62dba1e231083f489c391271a1f171c",
+        "homeTeam": "New England Patriots",
+        "awayTeam": "Denver Broncos",
+        "homeWinProb": 0.1469,
+        "awayWinProb": 0.8531,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-04T01:20:00Z",
+        "verdict": "PLAY",
+        "notes": [
+          "doctrine: PLAY DEN ML — calibrated 85.3%, edge vs entry 26.9%",
+          "non-divisional (raised floor 5%)",
+          "2026 gate: calibrated edge 26.9% (raw-conf edge was 15.6%) — calibration transferred, raw edge did not"
+        ]
+      },
+      {
+        "eventId": "37bc346543da471e067b695b862ccfe9",
+        "homeTeam": "Green Bay Packers",
+        "awayTeam": "Houston Texans",
+        "homeWinProb": 0.6232,
+        "awayWinProb": 0.3768,
+        "expectedMargin": null,
+        "calibrated": true,
+        "startTime": "2027-01-05T01:15:00Z",
+        "verdict": "PASS",
+        "notes": [
+          "doctrine: PASS GB ML — edge -4.5% < floor 5.0%",
+          "probability pinned to the de-vigged (power) entry market — no playable edge by doctrine; do not manufacture one",
+          "model read for reference only: calibrated 72.6%",
           "haircut −4pp (60–70% band): 62.0% → 58.0%",
           "non-divisional (raised floor 5%)",
-          "dome environment (directional +)",
-          "2026 gate: calibrated edge 1.2% (raw-conf edge was -13.3%) — calibration transferred, raw edge did not"
+          "2026 gate: calibrated edge 10.1% (raw-conf edge was -4.5%) — calibration transferred, raw edge did not"
         ]
       }
     ]
