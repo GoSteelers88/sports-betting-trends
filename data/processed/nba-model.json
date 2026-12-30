@@ -1,92 +1,20 @@
 {
-  "generatedAt": "2026-12-30T03:01:36.154Z",
+  "generatedAt": "2026-12-30T20:45:35.024Z",
   "source": "nba-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 10,
+  "recordCount": 6,
   "errors": [],
   "data": {
-    "generatedAt": "2026-12-30T03:01:36.154Z",
+    "generatedAt": "2026-12-30T20:45:35.024Z",
     "constants": {
       "netRtgToPoints": 0.45,
       "homeCourtBonus": 1.5,
       "logisticSlope": 0.105
     },
     "teamCount": 30,
-    "gameCount": 10,
+    "gameCount": 6,
     "results": [
-      {
-        "eventId": "fd_36475667",
-        "homeTeam": "Memphis Grizzlies",
-        "awayTeam": "San Antonio Spurs",
-        "homeWinProb": 0.5315,
-        "awayWinProb": 0.4685,
-        "expectedMargin": 1.2,
-        "homeNetRtg": 4.333333333333333,
-        "awayNetRtg": 5,
-        "calibrated": false,
-        "startTime": "2026-12-30T01:11:00.000Z"
-      },
-      {
-        "eventId": "fd_36475671",
-        "homeTeam": "Oklahoma City Thunder",
-        "awayTeam": "Milwaukee Bucks",
-        "homeWinProb": 0.6955,
-        "awayWinProb": 0.3045,
-        "expectedMargin": 7.86,
-        "homeNetRtg": -0.8571428571428571,
-        "awayNetRtg": -15,
-        "calibrated": false,
-        "startTime": "2026-12-30T01:11:00.000Z"
-      },
-      {
-        "eventId": "fd_36475668",
-        "homeTeam": "Dallas Mavericks",
-        "awayTeam": "Miami Heat",
-        "homeWinProb": 0.7217,
-        "awayWinProb": 0.2783,
-        "expectedMargin": 9.08,
-        "homeNetRtg": 6.125,
-        "awayNetRtg": -10.714285714285714,
-        "calibrated": false,
-        "startTime": "2026-12-30T01:13:00.000Z"
-      },
-      {
-        "eventId": "fd_36475665",
-        "homeTeam": "Portland Trail Blazers",
-        "awayTeam": "Brooklyn Nets",
-        "homeWinProb": 0.5583,
-        "awayWinProb": 0.4417,
-        "expectedMargin": 2.23,
-        "homeNetRtg": 0,
-        "awayNetRtg": -1.625,
-        "calibrated": false,
-        "startTime": "2026-12-30T03:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36475672",
-        "homeTeam": "Sacramento Kings",
-        "awayTeam": "Philadelphia 76ers",
-        "homeWinProb": 0.5202,
-        "awayWinProb": 0.4798,
-        "expectedMargin": 0.77,
-        "homeNetRtg": -7.625,
-        "awayNetRtg": -6,
-        "calibrated": false,
-        "startTime": "2026-12-30T03:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36475666",
-        "homeTeam": "Los Angeles Lakers",
-        "awayTeam": "Houston Rockets",
-        "homeWinProb": 0.433,
-        "awayWinProb": 0.567,
-        "expectedMargin": -2.57,
-        "homeNetRtg": -0.875,
-        "awayNetRtg": 8.166666666666666,
-        "calibrated": false,
-        "startTime": "2026-12-30T03:40:00.000Z"
-      },
       {
         "eventId": "fd_36478211",
         "homeTeam": "Detroit Pistons",
@@ -134,6 +62,30 @@
         "awayNetRtg": -1.875,
         "calibrated": false,
         "startTime": "2026-12-31T02:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36478214",
+        "homeTeam": "Phoenix Suns",
+        "awayTeam": "Philadelphia 76ers",
+        "homeWinProb": 0.4818,
+        "awayWinProb": 0.5182,
+        "expectedMargin": -0.69,
+        "homeNetRtg": -4.75,
+        "awayNetRtg": 0.125,
+        "calibrated": false,
+        "startTime": "2026-12-31T02:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36478216",
+        "homeTeam": "Golden State Warriors",
+        "awayTeam": "Houston Rockets",
+        "homeWinProb": 0.5254,
+        "awayWinProb": 0.4746,
+        "expectedMargin": 0.97,
+        "homeNetRtg": 3.25,
+        "awayNetRtg": 4.428571428571429,
+        "calibrated": false,
+        "startTime": "2026-12-31T03:10:00.000Z"
       }
     ]
   }
