@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-12-31T03:05:32.091Z",
+  "generatedAt": "2026-12-31T20:56:23.165Z",
   "source": "nhl-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 10,
+  "recordCount": 12,
   "errors": [
-    "unmodeled: Boston Fleet @ San Jose Sea Lions (fd_36481299)",
     "unmodeled: New York Sirens @ Seattle Torrent (fd_36483040)",
     "unmodeled: Niagara Purple Eagles @ Penn State Nittany Lions (fd_36465245)",
     "unmodeled: Hamilton Havoc @ Minnesota Frost (fd_36483044)",
@@ -26,63 +25,15 @@
     "unmodeled: Northeastern Huskies @ Liu Sharks (fd_36465214)"
   ],
   "data": {
-    "generatedAt": "2026-12-31T03:05:32.091Z",
+    "generatedAt": "2026-12-31T20:56:23.165Z",
     "constants": {
       "goalDiffToMargin": 0.5,
       "homeIceBonus": 0.2,
       "logisticSlope": 0.3
     },
     "teamCount": 31,
-    "gameCount": 29,
+    "gameCount": 30,
     "results": [
-      {
-        "eventId": "fd_36472143",
-        "homeTeam": "Boston Bruins",
-        "awayTeam": "Edmonton Oilers",
-        "homeWinProb": 0.4705,
-        "awayWinProb": 0.5295,
-        "expectedMargin": -0.39,
-        "homeNetRtg": -0.625,
-        "awayNetRtg": 0.5625,
-        "calibrated": false,
-        "startTime": "2026-12-31T00:46:00.000Z"
-      },
-      {
-        "eventId": "fd_36472142",
-        "homeTeam": "Vancouver Canucks",
-        "awayTeam": "Seattle Kraken",
-        "homeWinProb": 0.4805,
-        "awayWinProb": 0.5195,
-        "expectedMargin": -0.26,
-        "homeNetRtg": -1.3636363636363635,
-        "awayNetRtg": -0.4444444444444444,
-        "calibrated": false,
-        "startTime": "2026-12-31T02:40:00.000Z"
-      },
-      {
-        "eventId": "fd_36472141",
-        "homeTeam": "Los Angeles Kings",
-        "awayTeam": "Toronto Maple Leafs",
-        "homeWinProb": 0.5424,
-        "awayWinProb": 0.4576,
-        "expectedMargin": 0.57,
-        "homeNetRtg": 0.3333333333333333,
-        "awayNetRtg": -0.4,
-        "calibrated": false,
-        "startTime": "2026-12-31T03:10:00.000Z"
-      },
-      {
-        "eventId": "fd_36472137",
-        "homeTeam": "Columbus Blue Jackets",
-        "awayTeam": "Washington Capitals",
-        "homeWinProb": 0.4515,
-        "awayWinProb": 0.5485,
-        "expectedMargin": -0.65,
-        "homeNetRtg": -0.6153846153846154,
-        "awayNetRtg": 1.0833333333333333,
-        "calibrated": false,
-        "startTime": "2026-12-31T19:00:00.000Z"
-      },
       {
         "eventId": "fd_36472138",
         "homeTeam": "Detroit Red Wings",
@@ -93,7 +44,7 @@
         "homeNetRtg": -0.08333333333333333,
         "awayNetRtg": 1.6363636363636365,
         "calibrated": false,
-        "startTime": "2026-12-31T19:00:00.000Z"
+        "startTime": "2026-12-31T19:08:00.000Z"
       },
       {
         "eventId": "fd_36472139",
@@ -105,7 +56,19 @@
         "homeNetRtg": -0.6428571428571429,
         "awayNetRtg": -0.3333333333333333,
         "calibrated": false,
-        "startTime": "2026-12-31T19:00:00.000Z"
+        "startTime": "2026-12-31T19:09:00.000Z"
+      },
+      {
+        "eventId": "fd_36472137",
+        "homeTeam": "Columbus Blue Jackets",
+        "awayTeam": "Washington Capitals",
+        "homeWinProb": 0.4515,
+        "awayWinProb": 0.5485,
+        "expectedMargin": -0.65,
+        "homeNetRtg": -0.6153846153846154,
+        "awayNetRtg": 1.0833333333333333,
+        "calibrated": false,
+        "startTime": "2026-12-31T19:10:00.000Z"
       },
       {
         "eventId": "fd_36472140",
@@ -117,7 +80,7 @@
         "homeNetRtg": 0.46153846153846156,
         "awayNetRtg": -0.3333333333333333,
         "calibrated": false,
-        "startTime": "2026-12-31T19:00:00.000Z"
+        "startTime": "2026-12-31T19:10:00.000Z"
       },
       {
         "eventId": "fd_36472136",
@@ -129,7 +92,7 @@
         "homeNetRtg": 1,
         "awayNetRtg": 0.16666666666666666,
         "calibrated": false,
-        "startTime": "2026-12-31T20:00:00.000Z"
+        "startTime": "2026-12-31T20:10:00.000Z"
       },
       {
         "eventId": "fd_36472131",
@@ -141,7 +104,7 @@
         "homeNetRtg": 0.7272727272727273,
         "awayNetRtg": 0.46153846153846156,
         "calibrated": false,
-        "startTime": "2026-12-31T23:00:00.000Z"
+        "startTime": "2026-12-31T23:25:00.000Z"
       },
       {
         "eventId": "fd_36472130",
@@ -153,7 +116,67 @@
         "homeNetRtg": -1.2,
         "awayNetRtg": -0.3076923076923077,
         "calibrated": false,
-        "startTime": "2027-01-01T01:00:00.000Z"
+        "startTime": "2027-01-01T01:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36479809",
+        "homeTeam": "Nashville Predators",
+        "awayTeam": "Florida Panthers",
+        "homeWinProb": 0.5164,
+        "awayWinProb": 0.4836,
+        "expectedMargin": 0.22,
+        "homeNetRtg": 0.4,
+        "awayNetRtg": 0.36363636363636365,
+        "calibrated": false,
+        "startTime": "2027-01-01T19:00:00.000Z"
+      },
+      {
+        "eventId": "fd_36479810",
+        "homeTeam": "Chicago Blackhawks",
+        "awayTeam": "Boston Bruins",
+        "homeWinProb": 0.4728,
+        "awayWinProb": 0.5272,
+        "expectedMargin": -0.36,
+        "homeNetRtg": -1,
+        "awayNetRtg": 0.125,
+        "calibrated": false,
+        "startTime": "2027-01-01T20:00:00.000Z"
+      },
+      {
+        "eventId": "fd_36479808",
+        "homeTeam": "San Jose Sharks",
+        "awayTeam": "Philadelphia Flyers",
+        "homeWinProb": 0.5527,
+        "awayWinProb": 0.4473,
+        "expectedMargin": 0.71,
+        "homeNetRtg": 0.5833333333333334,
+        "awayNetRtg": -0.42857142857142855,
+        "calibrated": false,
+        "startTime": "2027-01-01T21:00:00.000Z"
+      },
+      {
+        "eventId": "fd_36479811",
+        "homeTeam": "Anaheim Ducks",
+        "awayTeam": "New Jersey Devils",
+        "homeWinProb": 0.5206,
+        "awayWinProb": 0.4794,
+        "expectedMargin": 0.27,
+        "homeNetRtg": 1.0714285714285714,
+        "awayNetRtg": 0.9230769230769231,
+        "calibrated": false,
+        "startTime": "2027-01-01T21:00:00.000Z"
+      },
+      {
+        "eventId": "fd_36479807",
+        "homeTeam": "Pittsburgh Penguins",
+        "awayTeam": "Minnesota Wild",
+        "homeWinProb": 0.4219,
+        "awayWinProb": 0.5781,
+        "expectedMargin": -1.05,
+        "homeNetRtg": -1,
+        "awayNetRtg": 1.5,
+        "calibrated": false,
+        "startTime": "2027-01-01T23:00:00.000Z"
       }
     ]
   }
