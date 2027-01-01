@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:01:31.453Z",
+  "generatedAt": "2027-01-01T10:01:23.642Z",
   "source": "nfl-quant-dryrun",
   "record": {
     "wins": 189,
@@ -95,8 +95,8 @@
   ],
   "props": {
     "record": {
-      "wins": 671,
-      "losses": 403,
+      "wins": 672,
+      "losses": 402,
       "pushes": 7
     },
     "settled": 1081,
@@ -109,7 +109,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Elite target share (8.4/gm) and reliable route runner; should see heavy volume even vs strong PHI D.",
+        "rationale": "Kelce's 73.2 yd avg and heavy target share (8.4/g) give solid cushion over 50 even against a tough PHI defense.",
         "season": 2024,
         "week": 22
       },
@@ -120,7 +120,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "High target volume (9.3/gm) and season avg 74 yds support over despite tough defensive matchup.",
+        "rationale": "Hopkins averaging 74.1 yds with heavy target share (9.3/g) should clear 50 vs KC's likely pass-heavy approach against PHI.",
         "season": 2024,
         "week": 22
       },
@@ -131,7 +131,7 @@
         "threshold": 50,
         "side": "over",
         "result": "loss",
-        "rationale": "Season avg 75 yds with 7.6 targets/gm; big-play WR1 role should exceed threshold in high-powered PHI offense.",
+        "rationale": "Brown's 75.1 yd avg vs KC's average pass D (19.4 PA/g) supports over despite run-heavy PHI gameplan.",
         "season": 2024,
         "week": 22
       },
@@ -153,7 +153,7 @@
         "threshold": 250,
         "side": "under",
         "result": "win",
-        "rationale": "Season avg only 194 passYds; PHI run-first scheme with Barkley workload keeps passing volume low.",
+        "rationale": "Run-heavy PHI attack (avg 193.6 pass yds), Barkley-centric gameplan limits dropbacks, big spread likely leans run-clock.",
         "season": 2024,
         "week": 22
       },
@@ -162,9 +162,9 @@
         "team": "KC",
         "stat": "passTDs",
         "threshold": 1.5,
-        "side": "under",
-        "result": "loss",
-        "rationale": "Stingy Eagles defense and likely game-script with run-heavy PHI offense reduces KC passing TD upside.",
+        "side": "over",
+        "result": "win",
+        "rationale": "Mahomes' 2.18 TD/g season avg and red-zone efficiency should clear 1.5 even vs elite PHI D in a close SB script.",
         "season": 2024,
         "week": 22
       },
@@ -186,7 +186,7 @@
         "threshold": 250,
         "side": "under",
         "result": "loss",
-        "rationale": "PHI defense elite (PA~358/19gm), dome neutralizes weather edge; tough pass rush likely limits volume below season avg 287.",
+        "rationale": "PHI's stingy defense (17.9 PA/g season avg) and strong pass rush likely suppress KC's 287 avg, close game script may limit volume.",
         "season": 2024,
         "week": 22
       }
