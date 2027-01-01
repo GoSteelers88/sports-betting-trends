@@ -1,24 +1,24 @@
 {
-  "fetchedAt": "2027-01-01T03:17:40.912Z",
+  "fetchedAt": "2027-01-01T21:22:34.631Z",
   "league": "basketball_nba",
   "regions": "us",
   "markets": "h2h,spreads,totals",
-  "eventCount": 7,
+  "eventCount": 6,
   "sampleEvent": {
-    "id": "fd_36480685",
+    "id": "fd_36483904",
     "sport_key": "basketball_nba",
-    "commence_time": "2027-01-01T01:11:00.000Z",
-    "home_team": "New Orleans Pelicans",
-    "away_team": "Los Angeles Lakers"
+    "commence_time": "2027-01-01T22:10:00.000Z",
+    "home_team": "Washington Wizards",
+    "away_team": "San Antonio Spurs"
   },
   "events": [
     {
-      "id": "fd_36480685",
+      "id": "fd_36483904",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2027-01-01T01:11:00.000Z",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "Los Angeles Lakers",
+      "commence_time": "2027-01-01T22:10:00.000Z",
+      "home_team": "Washington Wizards",
+      "away_team": "San Antonio Spurs",
       "bookmakers": [
         {
           "key": "fanduel",
@@ -28,12 +28,12 @@
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Los Angeles Lakers",
-                  "price": -100000
+                  "name": "San Antonio Spurs",
+                  "price": -650
                 },
                 {
-                  "name": "New Orleans Pelicans",
-                  "price": 7000
+                  "name": "Washington Wizards",
+                  "price": 480
                 }
               ]
             },
@@ -41,73 +41,14 @@
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "Los Angeles Lakers",
-                  "price": 106,
-                  "point": -12.5
+                  "name": "San Antonio Spurs",
+                  "price": -118,
+                  "point": -11.5
                 },
                 {
-                  "name": "New Orleans Pelicans",
-                  "price": -140,
-                  "point": 12.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 104,
-                  "point": 212.5
-                },
-                {
-                  "name": "Under",
-                  "price": -138,
-                  "point": 212.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36480688",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2027-01-01T01:12:00.000Z",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Miami Heat",
-      "bookmakers": [
-        {
-          "key": "fanduel",
-          "title": "FanDuel",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Miami Heat",
-                  "price": 134
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": -172
-                }
-              ]
-            },
-            {
-              "key": "spreads",
-              "outcomes": [
-                {
-                  "name": "Miami Heat",
-                  "price": 100,
-                  "point": 2.5
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": -132,
-                  "point": -2.5
+                  "name": "Washington Wizards",
+                  "price": -104,
+                  "point": 11.5
                 }
               ]
             },
@@ -117,56 +58,46 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 225.5
+                  "point": 216.5
                 },
                 {
                   "name": "Under",
-                  "price": -120,
-                  "point": 225.5
+                  "price": -110,
+                  "point": 216.5
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fd_36480689",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2027-01-01T02:11:00.000Z",
-      "home_team": "Phoenix Suns",
-      "away_team": "New York Knicks",
-      "bookmakers": [
+        },
         {
-          "key": "fanduel",
-          "title": "FanDuel",
+          "key": "bovada",
+          "title": "Bovada",
           "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "New York Knicks",
-                  "price": 680
-                },
-                {
-                  "name": "Phoenix Suns",
-                  "price": -1400
-                }
-              ]
-            },
             {
               "key": "spreads",
               "outcomes": [
                 {
-                  "name": "New York Knicks",
-                  "price": -120,
-                  "point": 14.5
+                  "name": "San Antonio Spurs",
+                  "price": -110,
+                  "point": -12
                 },
                 {
-                  "name": "Phoenix Suns",
+                  "name": "Washington Wizards",
                   "price": -110,
-                  "point": -14.5
+                  "point": 12
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "San Antonio Spurs",
+                  "price": -550
+                },
+                {
+                  "name": "Washington Wizards",
+                  "price": 390
                 }
               ]
             },
@@ -175,13 +106,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": -106,
-                  "point": 228.5
+                  "price": -110,
+                  "point": 216
                 },
                 {
                   "name": "Under",
-                  "price": -125,
-                  "point": 228.5
+                  "price": -110,
+                  "point": 216
                 }
               ]
             }
@@ -206,11 +137,11 @@
               "outcomes": [
                 {
                   "name": "Orlando Magic",
-                  "price": 205
+                  "price": 200
                 },
                 {
                   "name": "Detroit Pistons",
-                  "price": -250
+                  "price": -245
                 }
               ]
             },
@@ -219,12 +150,12 @@
               "outcomes": [
                 {
                   "name": "Orlando Magic",
-                  "price": -114,
+                  "price": -108,
                   "point": 6.5
                 },
                 {
                   "name": "Detroit Pistons",
-                  "price": -106,
+                  "price": -112,
                   "point": -6.5
                 }
               ]
@@ -234,13 +165,170 @@
               "outcomes": [
                 {
                   "name": "Over",
+                  "price": -112,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": -108,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Orlando Magic",
                   "price": -110,
-                  "point": 209.5
+                  "point": 6.5
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": -110,
+                  "point": -6.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Orlando Magic",
+                  "price": 210
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": -250
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 212.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 209.5
+                  "point": 212.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd_36483909",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2027-01-02T00:40:00.000Z",
+      "home_team": "Toronto Raptors",
+      "away_team": "Los Angeles Clippers",
+      "bookmakers": [
+        {
+          "key": "fanduel",
+          "title": "FanDuel",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 315
+                },
+                {
+                  "name": "Toronto Raptors",
+                  "price": -400
+                }
+              ]
+            },
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": -105,
+                  "point": 9.5
+                },
+                {
+                  "name": "Toronto Raptors",
+                  "price": -115,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -112,
+                  "point": 218.5
+                },
+                {
+                  "name": "Under",
+                  "price": -108,
+                  "point": 218.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": -110,
+                  "point": 9.5
+                },
+                {
+                  "name": "Toronto Raptors",
+                  "price": -110,
+                  "point": -9.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 295
+                },
+                {
+                  "name": "Toronto Raptors",
+                  "price": -390
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 218
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 218
                 }
               ]
             }
@@ -278,13 +366,62 @@
               "outcomes": [
                 {
                   "name": "Philadelphia 76ers",
-                  "price": -115,
-                  "point": -10.5
+                  "price": -104,
+                  "point": -12.5
                 },
                 {
                   "name": "Milwaukee Bucks",
-                  "price": -105,
-                  "point": 10.5
+                  "price": -118,
+                  "point": 12.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -114,
+                  "point": 229.5
+                },
+                {
+                  "name": "Under",
+                  "price": -106,
+                  "point": 229.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Philadelphia 76ers",
+                  "price": -110,
+                  "point": -12
+                },
+                {
+                  "name": "Milwaukee Bucks",
+                  "price": -110,
+                  "point": 12
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Philadelphia 76ers",
+                  "price": -550
+                },
+                {
+                  "name": "Milwaukee Bucks",
+                  "price": 390
                 }
               ]
             },
@@ -294,12 +431,12 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 225.5
+                  "point": 229.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 225.5
+                  "point": 229.5
                 }
               ]
             }
@@ -324,11 +461,11 @@
               "outcomes": [
                 {
                   "name": "Dallas Mavericks",
-                  "price": 730
+                  "price": 520
                 },
                 {
                   "name": "Houston Rockets",
-                  "price": -1150
+                  "price": -720
                 }
               ]
             },
@@ -337,13 +474,13 @@
               "outcomes": [
                 {
                   "name": "Dallas Mavericks",
-                  "price": -110,
-                  "point": 15.5
+                  "price": -114,
+                  "point": 13.5
                 },
                 {
                   "name": "Houston Rockets",
-                  "price": -110,
-                  "point": -15.5
+                  "price": -106,
+                  "point": -13.5
                 }
               ]
             },
@@ -353,12 +490,61 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 220.5
+                  "point": 219.5
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 220.5
+                  "point": 219.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": -110,
+                  "point": 13.5
+                },
+                {
+                  "name": "Houston Rockets",
+                  "price": -110,
+                  "point": -13.5
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 500
+                },
+                {
+                  "name": "Houston Rockets",
+                  "price": -750
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -110,
+                  "point": 219.5
+                },
+                {
+                  "name": "Under",
+                  "price": -110,
+                  "point": 219.5
                 }
               ]
             }
@@ -383,11 +569,11 @@
               "outcomes": [
                 {
                   "name": "Boston Celtics",
-                  "price": -290
+                  "price": -330
                 },
                 {
                   "name": "Utah Jazz",
-                  "price": 235
+                  "price": 265
                 }
               ]
             },
@@ -397,12 +583,61 @@
                 {
                   "name": "Boston Celtics",
                   "price": -115,
-                  "point": -6.5
+                  "point": -7.5
                 },
                 {
                   "name": "Utah Jazz",
                   "price": -105,
-                  "point": 6.5
+                  "point": 7.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": -115,
+                  "point": 223.5
+                },
+                {
+                  "name": "Under",
+                  "price": -105,
+                  "point": 223.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "bovada",
+          "title": "Bovada",
+          "markets": [
+            {
+              "key": "spreads",
+              "outcomes": [
+                {
+                  "name": "Boston Celtics",
+                  "price": -115,
+                  "point": -8
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": -105,
+                  "point": 8
+                }
+              ]
+            },
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Boston Celtics",
+                  "price": -310
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 255
                 }
               ]
             },
@@ -412,12 +647,12 @@
                 {
                   "name": "Over",
                   "price": -110,
-                  "point": 224.5
+                  "point": 224
                 },
                 {
                   "name": "Under",
                   "price": -110,
-                  "point": 224.5
+                  "point": 224
                 }
               ]
             }
