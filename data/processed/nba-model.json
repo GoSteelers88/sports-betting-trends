@@ -1,43 +1,31 @@
 {
-  "generatedAt": "2027-01-01T21:19:41.457Z",
+  "generatedAt": "2027-01-02T02:57:13.934Z",
   "source": "nba-efficiency-empirical",
   "status": "ok",
   "freshnessMins": 0,
-  "recordCount": 6,
+  "recordCount": 12,
   "errors": [],
   "data": {
-    "generatedAt": "2027-01-01T21:19:41.457Z",
+    "generatedAt": "2027-01-02T02:57:13.934Z",
     "constants": {
       "netRtgToPoints": 0.45,
       "homeCourtBonus": 1.5,
       "logisticSlope": 0.105
     },
     "teamCount": 30,
-    "gameCount": 6,
+    "gameCount": 12,
     "results": [
-      {
-        "eventId": "fd_36483904",
-        "homeTeam": "Washington Wizards",
-        "awayTeam": "San Antonio Spurs",
-        "homeWinProb": 0.429,
-        "awayWinProb": 0.571,
-        "expectedMargin": -2.72,
-        "homeNetRtg": -2,
-        "awayNetRtg": 7.384615384615385,
-        "calibrated": false,
-        "startTime": "2027-01-01T22:10:00.000Z"
-      },
       {
         "eventId": "fd_36483906",
         "homeTeam": "Detroit Pistons",
         "awayTeam": "Orlando Magic",
-        "homeWinProb": 0.5228,
-        "awayWinProb": 0.4772,
-        "expectedMargin": 0.87,
+        "homeWinProb": 0.4902,
+        "awayWinProb": 0.5098,
+        "expectedMargin": -0.38,
         "homeNetRtg": 3.5,
-        "awayNetRtg": 4.9,
+        "awayNetRtg": 7.666666666666667,
         "calibrated": false,
-        "startTime": "2027-01-02T00:40:00.000Z"
+        "startTime": "2027-01-02T00:41:00.000Z"
       },
       {
         "eventId": "fd_36483909",
@@ -49,7 +37,7 @@
         "homeNetRtg": 6.222222222222222,
         "awayNetRtg": -7.6,
         "calibrated": false,
-        "startTime": "2027-01-02T00:40:00.000Z"
+        "startTime": "2027-01-02T00:42:00.000Z"
       },
       {
         "eventId": "fd_36483907",
@@ -61,31 +49,115 @@
         "homeNetRtg": -2.625,
         "awayNetRtg": -0.5555555555555556,
         "calibrated": false,
-        "startTime": "2027-01-02T01:10:00.000Z"
+        "startTime": "2027-01-02T01:11:00.000Z"
       },
       {
         "eventId": "fd_36483905",
         "homeTeam": "Houston Rockets",
         "awayTeam": "Dallas Mavericks",
-        "homeWinProb": 0.558,
-        "awayWinProb": 0.442,
-        "expectedMargin": 2.22,
+        "homeWinProb": 0.5497,
+        "awayWinProb": 0.4503,
+        "expectedMargin": 1.9,
         "homeNetRtg": 7.888888888888889,
-        "awayNetRtg": 6.285714285714286,
+        "awayNetRtg": 7,
         "calibrated": false,
-        "startTime": "2027-01-02T01:40:00.000Z"
+        "startTime": "2027-01-02T01:41:00.000Z"
       },
       {
         "eventId": "fd_36483908",
         "homeTeam": "Utah Jazz",
         "awayTeam": "Boston Celtics",
-        "homeWinProb": 0.4262,
-        "awayWinProb": 0.5738,
-        "expectedMargin": -2.83,
-        "homeNetRtg": -0.875,
-        "awayNetRtg": 8.75,
+        "homeWinProb": 0.412,
+        "awayWinProb": 0.588,
+        "expectedMargin": -3.39,
+        "homeNetRtg": -0.7142857142857143,
+        "awayNetRtg": 10.142857142857142,
         "calibrated": false,
-        "startTime": "2027-01-02T02:40:00.000Z"
+        "startTime": "2027-01-02T02:42:00.000Z"
+      },
+      {
+        "eventId": "fd_36486330",
+        "homeTeam": "Charlotte Hornets",
+        "awayTeam": "Cleveland Cavaliers",
+        "homeWinProb": 0.6636,
+        "awayWinProb": 0.3364,
+        "expectedMargin": 6.47,
+        "homeNetRtg": 3.1666666666666665,
+        "awayNetRtg": -7.875,
+        "calibrated": false,
+        "startTime": "2027-01-02T18:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36486331",
+        "homeTeam": "Denver Nuggets",
+        "awayTeam": "New York Knicks",
+        "homeWinProb": 0.5549,
+        "awayWinProb": 0.4451,
+        "expectedMargin": 2.1,
+        "homeNetRtg": -1.6666666666666667,
+        "awayNetRtg": -3,
+        "calibrated": false,
+        "startTime": "2027-01-02T22:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36486335",
+        "homeTeam": "Indiana Pacers",
+        "awayTeam": "Minnesota Timberwolves",
+        "homeWinProb": 0.4812,
+        "awayWinProb": 0.5188,
+        "expectedMargin": -0.72,
+        "homeNetRtg": 1.875,
+        "awayNetRtg": 6.8,
+        "calibrated": false,
+        "startTime": "2027-01-03T00:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36486336",
+        "homeTeam": "New Orleans Pelicans",
+        "awayTeam": "Miami Heat",
+        "homeWinProb": 0.5819,
+        "awayWinProb": 0.4181,
+        "expectedMargin": 3.15,
+        "homeNetRtg": -7,
+        "awayNetRtg": -10.666666666666666,
+        "calibrated": false,
+        "startTime": "2027-01-03T00:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36486333",
+        "homeTeam": "Chicago Bulls",
+        "awayTeam": "Los Angeles Lakers",
+        "homeWinProb": 0.4808,
+        "awayWinProb": 0.5192,
+        "expectedMargin": -0.73,
+        "homeNetRtg": -0.4,
+        "awayNetRtg": 4.555555555555555,
+        "calibrated": false,
+        "startTime": "2027-01-03T01:10:00.000Z"
+      },
+      {
+        "eventId": "fd_36486337",
+        "homeTeam": "Golden State Warriors",
+        "awayTeam": "Brooklyn Nets",
+        "homeWinProb": 0.5806,
+        "awayWinProb": 0.4194,
+        "expectedMargin": 3.1,
+        "homeNetRtg": 3.25,
+        "awayNetRtg": -0.3,
+        "calibrated": false,
+        "startTime": "2027-01-03T01:40:00.000Z"
+      },
+      {
+        "eventId": "fd_36486328",
+        "homeTeam": "Phoenix Suns",
+        "awayTeam": "Sacramento Kings",
+        "homeWinProb": 0.672,
+        "awayWinProb": 0.328,
+        "expectedMargin": 6.83,
+        "homeNetRtg": -1.3,
+        "awayNetRtg": -13.142857142857142,
+        "calibrated": false,
+        "startTime": "2027-01-03T02:10:00.000Z"
       }
     ]
   }
